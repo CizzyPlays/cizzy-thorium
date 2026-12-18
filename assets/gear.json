@@ -1,0 +1,699 @@
+{
+  "version": "0.1.0",
+  "title": "Terraria Progression Hub",
+  "classes": {
+    "mage": {
+      "name": "Mage",
+      "subtitle": "Mana, spellbooks, staves, and devastating magic",
+      "accent": "#b78cff",
+      "icon": "\u2726",
+      "wiki": "https://calamitymod.wiki.gg/wiki/Guide:Class_setups"
+    },
+    "melee": {
+      "name": "Melee",
+      "subtitle": "Close-range power, blades, and heavy defense",
+      "accent": "#ff987a",
+      "icon": "\u2694",
+      "wiki": "https://calamitymod.wiki.gg/wiki/Guide:Class_setups"
+    },
+    "ranger": {
+      "name": "Ranger",
+      "subtitle": "Bows, guns, ammunition, and precision damage",
+      "accent": "#7ed6a5",
+      "icon": "\u27b6",
+      "wiki": "https://calamitymod.wiki.gg/wiki/Guide:Class_setups"
+    }
+  },
+  "stages": [
+    {
+      "id": "early",
+      "name": "Early game",
+      "gate": "Before the first major boss",
+      "note": "Explore, gather life crystals, build mobility, and prepare a reliable class weapon.",
+      "gear": {
+        "mage": [
+          [
+            "Amethyst / Topaz / Sapphire Staff",
+            "Weapon",
+            "Vanilla",
+            "Craft from gems and metal bars; use the strongest gem staff you can make."
+          ],
+          [
+            "Wand of Sparking",
+            "Weapon",
+            "Vanilla",
+            "Found in surface chests; useful as an early backup."
+          ],
+          [
+            "Jungle armor",
+            "Armor",
+            "Vanilla",
+            "Magic-focused armor crafted from Jungle materials."
+          ],
+          [
+            "Mana Flower",
+            "Accessory",
+            "Vanilla",
+            "Optional quality-of-life accessory; reduces the need to manually use mana potions."
+          ]
+        ],
+        "melee": [
+          [
+            "Enchanted Sword",
+            "Weapon",
+            "Vanilla",
+            "Found in enchanted sword shrines or obtained through other world loot methods."
+          ],
+          [
+            "Starfury",
+            "Weapon",
+            "Vanilla",
+            "Found in Skyware Chests on floating islands."
+          ],
+          [
+            "Fossil armor",
+            "Armor",
+            "Vanilla",
+            "A strong early option if you prefer ranged-style support; not a melee damage set."
+          ],
+          [
+            "Feral Claws",
+            "Accessory",
+            "Vanilla",
+            "Found in Jungle chests; improves melee speed."
+          ]
+        ],
+        "ranger": [
+          [
+            "Gold / Platinum Bow",
+            "Weapon",
+            "Vanilla",
+            "Craft the best bow available from your world's ore."
+          ],
+          [
+            "Boomstick",
+            "Weapon",
+            "Vanilla",
+            "Found in Ivy Chests in the Underground Jungle."
+          ],
+          [
+            "Fossil armor",
+            "Armor",
+            "Vanilla",
+            "Crafted from sturdy fossils; useful ranged armor."
+          ],
+          [
+            "Ranger Emblem",
+            "Accessory",
+            "Vanilla",
+            "Not available yet; revisit after Wall of Flesh."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pre-skeletron",
+      "name": "Pre-Skeletron",
+      "gate": "Eye of Cthulhu, evil boss, and early exploration",
+      "note": "Calamity adds optional bosses and events. Check the Boss Checklist and your world's available progression before moving on.",
+      "gear": {
+        "mage": [
+          [
+            "Jungle armor",
+            "Armor",
+            "Vanilla",
+            "Strong magic bonuses for this point in progression."
+          ],
+          [
+            "Demon Scythe",
+            "Weapon",
+            "Vanilla",
+            "Dropped by Demons in the Underworld; powerful but takes practice."
+          ],
+          [
+            "Aqua Scepter",
+            "Weapon",
+            "Vanilla",
+            "Found in the Dungeon after Skeletron; listed here as a next-step target, not pre-Skeletron gear."
+          ],
+          [
+            "Mana Regeneration Band",
+            "Accessory",
+            "Vanilla",
+            "Crafted from a Band of Starpower and Band of Regeneration."
+          ]
+        ],
+        "melee": [
+          [
+            "Blade of Grass",
+            "Weapon",
+            "Vanilla",
+            "Crafted with Jungle materials."
+          ],
+          [
+            "Malaise / Artery",
+            "Weapon",
+            "Vanilla",
+            "Yoyos crafted from evil-biome materials."
+          ],
+          [
+            "Molten armor",
+            "Armor",
+            "Vanilla",
+            "Crafted from Hellstone; strong pre-Hardmode defense."
+          ],
+          [
+            "Feral Claws",
+            "Accessory",
+            "Vanilla",
+            "Jungle chest loot; melee speed."
+          ]
+        ],
+        "ranger": [
+          [
+            "Minishark",
+            "Weapon",
+            "Vanilla",
+            "Purchased from the Arms Dealer; pair with suitable bullets."
+          ],
+          [
+            "The Bee's Knees",
+            "Weapon",
+            "Vanilla",
+            "Dropped by Queen Bee."
+          ],
+          [
+            "Necro armor",
+            "Armor",
+            "Vanilla",
+            "Crafted from bones and Cobweb; ranged-focused."
+          ],
+          [
+            "Stinger Necklace",
+            "Accessory",
+            "Thorium",
+            "Thorium content varies by version; verify availability and recipe in Recipe Browser."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pre-wall",
+      "name": "Pre-Wall of Flesh",
+      "gate": "Skeletron defeated; prepare for the Underworld",
+      "note": "Finish useful pre-Hardmode exploration and collect class-specific upgrades before entering Hardmode.",
+      "gear": {
+        "mage": [
+          [
+            "Demon Scythe",
+            "Weapon",
+            "Vanilla",
+            "Reliable piercing magic option from Underworld Demons."
+          ],
+          [
+            "Water Bolt",
+            "Weapon",
+            "Vanilla",
+            "Found in the Dungeon; strong in enclosed spaces."
+          ],
+          [
+            "Meteor armor",
+            "Armor",
+            "Vanilla",
+            "Pairs especially well with the Space Gun."
+          ],
+          [
+            "Space Gun",
+            "Weapon",
+            "Vanilla",
+            "With Meteor armor, it has no mana cost."
+          ]
+        ],
+        "melee": [
+          [
+            "Night's Edge",
+            "Weapon",
+            "Vanilla",
+            "Crafted from several major pre-Hardmode swords."
+          ],
+          [
+            "Cascade",
+            "Weapon",
+            "Vanilla",
+            "Dropped by enemies in the Underworld."
+          ],
+          [
+            "Molten armor",
+            "Armor",
+            "Vanilla",
+            "High defense and melee bonuses."
+          ],
+          [
+            "Obsidian Shield",
+            "Accessory",
+            "Vanilla",
+            "Knockback immunity and fire-blocking utility."
+          ]
+        ],
+        "ranger": [
+          [
+            "Phoenix Blaster",
+            "Weapon",
+            "Vanilla",
+            "Crafted from a Handgun and Hellstone Bars."
+          ],
+          [
+            "Hellwing Bow",
+            "Weapon",
+            "Vanilla",
+            "Found in Shadow Chests in the Underworld."
+          ],
+          [
+            "Necro armor",
+            "Armor",
+            "Vanilla",
+            "Ranged damage and ammo conservation."
+          ],
+          [
+            "Molten Quiver",
+            "Accessory",
+            "Vanilla",
+            "Useful arrow-focused accessory crafted from quiver components."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "early-hardmode",
+      "name": "Early Hardmode",
+      "gate": "Wall of Flesh defeated",
+      "note": "Break altars or use your chosen world progression, mine Hardmode ores, and upgrade armor and weapons. Recheck class setups after each mechanical boss.",
+      "gear": {
+        "mage": [
+          [
+            "Crystal Serpent",
+            "Weapon",
+            "Vanilla",
+            "Fishing in the Hallow."
+          ],
+          [
+            "Sky Fracture",
+            "Weapon",
+            "Vanilla",
+            "Crafted from magic materials including Souls of Light."
+          ],
+          [
+            "Cobalt / Palladium armor",
+            "Armor",
+            "Vanilla",
+            "Early Hardmode ore armor; choose the mage headpiece."
+          ],
+          [
+            "Sorcerer Emblem",
+            "Accessory",
+            "Vanilla",
+            "Dropped by Wall of Flesh."
+          ]
+        ],
+        "melee": [
+          [
+            "Shadowflame Knife",
+            "Weapon",
+            "Vanilla",
+            "Dropped by Goblin Warlock during the Hardmode Goblin Army."
+          ],
+          [
+            "Dao of Pow",
+            "Weapon",
+            "Vanilla",
+            "Crafted from Hardmode materials."
+          ],
+          [
+            "Adamantite / Titanium armor",
+            "Armor",
+            "Vanilla",
+            "Choose the melee helmet."
+          ],
+          [
+            "Warrior Emblem",
+            "Accessory",
+            "Vanilla",
+            "Dropped by Wall of Flesh."
+          ]
+        ],
+        "ranger": [
+          [
+            "Daedalus Stormbow",
+            "Weapon",
+            "Vanilla",
+            "Dropped by Hallowed Mimics."
+          ],
+          [
+            "Onyx Blaster",
+            "Weapon",
+            "Vanilla",
+            "Crafted from a Shotgun and Hardmode materials."
+          ],
+          [
+            "Adamantite / Titanium armor",
+            "Armor",
+            "Vanilla",
+            "Choose the ranged helmet."
+          ],
+          [
+            "Ranger Emblem",
+            "Accessory",
+            "Vanilla",
+            "Dropped by Wall of Flesh."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "post-mech",
+      "name": "After the mechanical bosses",
+      "gate": "All three mechanical bosses defeated",
+      "note": "Hallowed gear and class-specific drops open up. Calamity progression adds more optional encounters around this point.",
+      "gear": {
+        "mage": [
+          [
+            "Crystal Storm",
+            "Weapon",
+            "Vanilla",
+            "Crafted at a Mythril or Orichalcum Anvil."
+          ],
+          [
+            "Spirit Flame",
+            "Weapon",
+            "Vanilla",
+            "Found through Hardmode desert spirit materials."
+          ],
+          [
+            "Hallowed armor",
+            "Armor",
+            "Vanilla",
+            "Use the mage headpiece."
+          ],
+          [
+            "Celestial Cuffs",
+            "Accessory",
+            "Vanilla",
+            "Improves mana pickup and maximum mana."
+          ]
+        ],
+        "melee": [
+          [
+            "True Night's Edge",
+            "Weapon",
+            "Vanilla",
+            "Upgrade Night's Edge with mechanical-boss materials."
+          ],
+          [
+            "Light Disc",
+            "Weapon",
+            "Vanilla",
+            "Craft multiple discs for sustained throwing damage."
+          ],
+          [
+            "Hallowed armor",
+            "Armor",
+            "Vanilla",
+            "Use the melee helmet."
+          ],
+          [
+            "Fire Gauntlet",
+            "Accessory",
+            "Vanilla",
+            "Melee speed and damage utility."
+          ]
+        ],
+        "ranger": [
+          [
+            "Megashark",
+            "Weapon",
+            "Vanilla",
+            "Crafted with the Minishark, shark fins, illegal gun parts, and Souls of Might."
+          ],
+          [
+            "Chlorophyte Shotbow",
+            "Weapon",
+            "Vanilla",
+            "Crafted from Chlorophyte Bars."
+          ],
+          [
+            "Hallowed armor",
+            "Armor",
+            "Vanilla",
+            "Use the ranged helmet."
+          ],
+          [
+            "Magic Quiver",
+            "Accessory",
+            "Vanilla",
+            "Useful for bow-focused builds."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "plantera",
+      "name": "After Plantera",
+      "gate": "Plantera defeated",
+      "note": "Dungeon and Temple progression open up. Calamity adds additional boss and biome equipment options.",
+      "gear": {
+        "mage": [
+          [
+            "Razorblade Typhoon",
+            "Weapon",
+            "Vanilla",
+            "Dropped by Duke Fishron."
+          ],
+          [
+            "Inferno Fork",
+            "Weapon",
+            "Vanilla",
+            "Dropped by Diabolists in the post-Plantera Dungeon."
+          ],
+          [
+            "Spectre armor",
+            "Armor",
+            "Vanilla",
+            "Choose the hood for healing or mask for damage."
+          ],
+          [
+            "Celestial Emblem",
+            "Accessory",
+            "Vanilla",
+            "Upgraded magic damage and pickup range."
+          ]
+        ],
+        "melee": [
+          [
+            "Terra Blade",
+            "Weapon",
+            "Vanilla",
+            "Crafted from upgraded sword components."
+          ],
+          [
+            "Possessed Hatchet",
+            "Weapon",
+            "Vanilla",
+            "Dropped by Golem."
+          ],
+          [
+            "Turtle armor",
+            "Armor",
+            "Vanilla",
+            "High defense and melee set bonus."
+          ],
+          [
+            "Warrior Emblem",
+            "Accessory",
+            "Vanilla",
+            "Continue using or upgrade as desired."
+          ]
+        ],
+        "ranger": [
+          [
+            "Tsunami",
+            "Weapon",
+            "Vanilla",
+            "Dropped by Duke Fishron."
+          ],
+          [
+            "Vortex Beater",
+            "Weapon",
+            "Vanilla",
+            "Crafted from Luminite and Vortex Fragments after Moon Lord; future target."
+          ],
+          [
+            "Shroomite armor",
+            "Armor",
+            "Vanilla",
+            "Crafted from Shroomite Bars; select the helmet matching your weapon type."
+          ],
+          [
+            "Sniper Scope",
+            "Accessory",
+            "Vanilla",
+            "Ranged damage and zoom utility."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "moon-lord",
+      "name": "After Moon Lord",
+      "gate": "Moon Lord defeated",
+      "note": "Luminite and pillar fragments unlock major upgrades. Calamity's post-Moon Lord progression continues far beyond vanilla endgame.",
+      "gear": {
+        "mage": [
+          [
+            "Nebula Blaze",
+            "Weapon",
+            "Vanilla",
+            "Crafted from Nebula Fragments."
+          ],
+          [
+            "Last Prism",
+            "Weapon",
+            "Vanilla",
+            "Dropped by Moon Lord."
+          ],
+          [
+            "Nebula armor",
+            "Armor",
+            "Vanilla",
+            "Magic-focused endgame vanilla armor."
+          ],
+          [
+            "Celestial Cuffs",
+            "Accessory",
+            "Vanilla",
+            "Mana sustain option."
+          ]
+        ],
+        "melee": [
+          [
+            "Solar Eruption",
+            "Weapon",
+            "Vanilla",
+            "Crafted from Solar Fragments."
+          ],
+          [
+            "Daybreak",
+            "Weapon",
+            "Vanilla",
+            "Crafted from Solar Fragments."
+          ],
+          [
+            "Solar Flare armor",
+            "Armor",
+            "Vanilla",
+            "Vanilla endgame melee armor."
+          ],
+          [
+            "Fire Gauntlet",
+            "Accessory",
+            "Vanilla",
+            "Melee-focused accessory."
+          ]
+        ],
+        "ranger": [
+          [
+            "Phantasm",
+            "Weapon",
+            "Vanilla",
+            "Crafted from Vortex Fragments."
+          ],
+          [
+            "S.D.M.G.",
+            "Weapon",
+            "Vanilla",
+            "Dropped by Moon Lord."
+          ],
+          [
+            "Vortex armor",
+            "Armor",
+            "Vanilla",
+            "Vanilla endgame ranged armor."
+          ],
+          [
+            "Sniper Scope",
+            "Accessory",
+            "Vanilla",
+            "Ranged damage and zoom utility."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "calamity-endgame",
+      "name": "Calamity post-Moon Lord",
+      "gate": "Continue through Calamity's post-Moon Lord bosses",
+      "note": "This tier is intentionally a planning checkpoint rather than a fixed loadout. Calamity has many version-sensitive gear changes; use the current class-setup guide and Recipe Browser for the exact next upgrade in your installed version.",
+      "gear": {
+        "mage": [
+          [
+            "Auric Tesla armor",
+            "Armor",
+            "Calamity",
+            "Late-game Calamity mage armor target; confirm current recipe in-game."
+          ],
+          [
+            "Calamity mage weapon upgrades",
+            "Weapon",
+            "Calamity",
+            "Use the current class setup guide for your next boss-specific weapon."
+          ],
+          [
+            "Class damage accessories",
+            "Accessory",
+            "Calamity",
+            "Re-evaluate accessory slots after each major boss."
+          ]
+        ],
+        "melee": [
+          [
+            "Auric Tesla armor",
+            "Armor",
+            "Calamity",
+            "Late-game Calamity melee armor target; confirm current recipe in-game."
+          ],
+          [
+            "Calamity melee weapon upgrades",
+            "Weapon",
+            "Calamity",
+            "Use the current class setup guide for your next boss-specific weapon."
+          ],
+          [
+            "Class damage accessories",
+            "Accessory",
+            "Calamity",
+            "Re-evaluate accessory slots after each major boss."
+          ]
+        ],
+        "ranger": [
+          [
+            "Auric Tesla armor",
+            "Armor",
+            "Calamity",
+            "Late-game Calamity ranged armor target; confirm current recipe in-game."
+          ],
+          [
+            "Calamity ranged weapon upgrades",
+            "Weapon",
+            "Calamity",
+            "Use the current class setup guide for your next boss-specific weapon."
+          ],
+          [
+            "Class damage accessories",
+            "Accessory",
+            "Calamity",
+            "Re-evaluate accessory slots after each major boss."
+          ]
+        ]
+      }
+    }
+  ]
+}
