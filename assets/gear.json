@@ -1,112 +1,312 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "title": "Terraria Progression Hub",
   "classes": {
     "mage": {
       "name": "Mage",
       "subtitle": "Mana, spellbooks, staves, and devastating magic",
       "accent": "#b78cff",
-      "icon": "\u2726",
+      "icon": "✦",
       "wiki": "https://calamitymod.wiki.gg/wiki/Guide:Class_setups"
     },
     "melee": {
       "name": "Melee",
       "subtitle": "Close-range power, blades, and heavy defense",
       "accent": "#ff987a",
-      "icon": "\u2694",
+      "icon": "⚔",
       "wiki": "https://calamitymod.wiki.gg/wiki/Guide:Class_setups"
     },
     "ranger": {
       "name": "Ranger",
       "subtitle": "Bows, guns, ammunition, and precision damage",
       "accent": "#7ed6a5",
-      "icon": "\u27b6",
+      "icon": "➶",
       "wiki": "https://calamitymod.wiki.gg/wiki/Guide:Class_setups"
     }
   },
   "stages": [
     {
-      "id": "early",
-      "name": "Early game",
-      "gate": "Before the first major boss",
-      "note": "Explore, gather life crystals, build mobility, and prepare a reliable class weapon.",
+      "id": "pre-boss",
+      "name": "Pre-boss",
+      "gate": "Before defeating the first major bosses",
+      "note": "Start with Calamity Starter Bag gear and explore the surface, caves, tundra and ocean. Thorium's Grand Thunder Bird and Queen Jellyfish are early encounters. These are options, not a requirement to farm every item.",
       "gear": {
         "mage": [
           [
-            "Amethyst / Topaz / Sapphire Staff",
+            "Flurry",
             "Weapon",
-            "Vanilla",
-            "Craft from gems and metal bars; use the strongest gem staff you can make."
+            "Thorium",
+            "Thorium magic weapon listed for the pre-boss tier."
           ],
           [
-            "Wand of Sparking",
+            "Ice Cube",
             "Weapon",
-            "Vanilla",
-            "Found in surface chests; useful as an early backup."
+            "Thorium",
+            "Thorium magic weapon listed for the pre-boss tier."
           ],
           [
-            "Jungle armor",
-            "Armor",
-            "Vanilla",
-            "Magic-focused armor crafted from Jungle materials."
+            "Opal Staff",
+            "Weapon",
+            "Thorium",
+            "Craft or obtain using the Thorium progression route."
           ],
           [
-            "Mana Flower",
+            "Aquamarine Staff",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-boss magic option."
+          ],
+          [
+            "Thorium Staff",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-boss magic option."
+          ],
+          [
+            "Enchanted Staff",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-boss magic option."
+          ],
+          [
+            "Spirit Glyph",
             "Accessory",
-            "Vanilla",
-            "Optional quality-of-life accessory; reduces the need to manually use mana potions."
+            "Calamity",
+            "Calamity magic/general utility option listed in early progression."
           ]
         ],
         "melee": [
           [
-            "Enchanted Sword",
+            "Ice Lance",
             "Weapon",
-            "Vanilla",
-            "Found in enchanted sword shrines or obtained through other world loot methods."
+            "Thorium",
+            "Thorium pre-boss melee weapon."
           ],
           [
-            "Starfury",
+            "The Snowball",
             "Weapon",
-            "Vanilla",
-            "Found in Skyware Chests on floating islands."
+            "Thorium",
+            "Thorium pre-boss melee weapon."
           ],
           [
-            "Fossil armor",
-            "Armor",
-            "Vanilla",
-            "A strong early option if you prefer ranged-style support; not a melee damage set."
+            "Cold Front",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-boss melee weapon."
           ],
           [
-            "Feral Claws",
+            "Coral Slasher",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-boss melee weapon."
+          ],
+          [
+            "Coral Polearm",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-boss melee weapon."
+          ],
+          [
+            "Red Hourglass",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-boss melee weapon."
+          ],
+          [
+            "Ruby Ring",
             "Accessory",
-            "Vanilla",
-            "Found in Jungle chests; improves melee speed."
+            "Thorium",
+            "Thorium pre-boss accessory."
           ]
         ],
         "ranger": [
           [
-            "Gold / Platinum Bow",
+            "Frost Fury",
             "Weapon",
-            "Vanilla",
-            "Craft the best bow available from your world's ore."
+            "Thorium",
+            "Thorium pre-boss ranged weapon."
           ],
           [
-            "Boomstick",
+            "Coral Crossbow",
             "Weapon",
-            "Vanilla",
-            "Found in Ivy Chests in the Underground Jungle."
+            "Thorium",
+            "Thorium pre-boss ranged weapon."
           ],
           [
-            "Fossil armor",
-            "Armor",
-            "Vanilla",
-            "Crafted from sturdy fossils; useful ranged armor."
+            "Thorium Bow",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-boss ranged weapon."
           ],
           [
-            "Ranger Emblem",
+            "Thorium Revolver",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-boss ranged weapon."
+          ],
+          [
+            "Trapper",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-boss ranged weapon."
+          ],
+          [
+            "Webgun",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-boss ranged weapon."
+          ],
+          [
+            "Icy Arrow / Talon Arrow",
+            "Ammo",
+            "Thorium",
+            "Thorium ammunition options listed for early ranged progression."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mid-pre-hardmode",
+      "name": "Mid Pre-Hardmode",
+      "gate": "After Eater of Worlds or Brain of Cthulhu; before Skeletron",
+      "note": "Calamity's Desert Scourge, Crabulon and evil biome boss open up Victide-era gear and Sunken Sea exploration. Thorium's Queen Jellyfish and Viscount provide additional class options.",
+      "gear": {
+        "mage": [
+          [
+            "Abyssal Tome",
+            "Weapon",
+            "Calamity",
+            "Calamity magic weapon available in pre-Wall progression."
+          ],
+          [
+            "Blood Bath",
+            "Weapon",
+            "Calamity",
+            "Calamity magic weapon listed for this tier."
+          ],
+          [
+            "Shaderain Staff",
+            "Weapon",
+            "Calamity",
+            "Calamity magic weapon listed before Skeletron."
+          ],
+          [
+            "Tradewinds",
+            "Weapon",
+            "Calamity",
+            "Calamity magic weapon listed before Skeletron."
+          ],
+          [
+            "Shadowflame Staff",
+            "Weapon",
+            "Thorium",
+            "Thorium mid-pre-Hardmode magic weapon."
+          ],
+          [
+            "Detached Blaster",
+            "Weapon",
+            "Thorium",
+            "Thorium mid-pre-Hardmode magic weapon."
+          ],
+          [
+            "Dark Tome",
+            "Weapon",
+            "Thorium",
+            "Thorium mid-pre-Hardmode magic weapon."
+          ],
+          [
+            "Mana Bauble",
             "Accessory",
-            "Vanilla",
-            "Not available yet; revisit after Wall of Flesh."
+            "Thorium",
+            "Thorium magic accessory for this stage."
+          ]
+        ],
+        "melee": [
+          [
+            "Seashine Sword",
+            "Weapon",
+            "Calamity",
+            "Calamity early progression melee weapon."
+          ],
+          [
+            "Urchin Mace",
+            "Weapon",
+            "Calamity",
+            "Calamity weapon; particularly useful against multi-hit targets."
+          ],
+          [
+            "Trimarang",
+            "Weapon",
+            "Calamity",
+            "Calamity class-setup option for this stage."
+          ],
+          [
+            "Phaseblade",
+            "Weapon",
+            "Thorium",
+            "Thorium mid-pre-Hardmode melee weapon."
+          ],
+          [
+            "Leather Sheath",
+            "Accessory",
+            "Thorium",
+            "Thorium melee accessory listed for this tier."
+          ],
+          [
+            "Ruby Ring",
+            "Accessory",
+            "Thorium",
+            "Thorium accessory; remains an option from the earlier tier."
+          ]
+        ],
+        "ranger": [
+          [
+            "Fungicide",
+            "Weapon",
+            "Calamity",
+            "Calamity ranged weapon; pair with Musket Balls or Tungsten Bullets."
+          ],
+          [
+            "Spark Spreader",
+            "Weapon",
+            "Calamity",
+            "Calamity early ranged option."
+          ],
+          [
+            "Yew Wood Bow",
+            "Weapon",
+            "Thorium",
+            "Thorium mid-pre-Hardmode ranged weapon."
+          ],
+          [
+            "Yew Wood Flintlock",
+            "Weapon",
+            "Thorium",
+            "Thorium mid-pre-Hardmode ranged weapon."
+          ],
+          [
+            "Goblin Warpipe",
+            "Weapon",
+            "Thorium",
+            "Thorium mid-pre-Hardmode ranged weapon."
+          ],
+          [
+            "Yew Wood armor",
+            "Armor",
+            "Thorium",
+            "Thorium ranged armor option for this tier."
+          ],
+          [
+            "Thumb Ring",
+            "Accessory",
+            "Thorium",
+            "Thorium ranged accessory."
+          ],
+          [
+            "Emerald Ring",
+            "Accessory",
+            "Thorium",
+            "Thorium accessory option."
           ]
         ]
       }
@@ -114,85 +314,175 @@
     {
       "id": "pre-skeletron",
       "name": "Pre-Skeletron",
-      "gate": "Eye of Cthulhu, evil boss, and early exploration",
-      "note": "Calamity adds optional bosses and events. Check the Boss Checklist and your world's available progression before moving on.",
+      "gate": "Hive Mind or Perforators defeated; before Skeletron",
+      "note": "Calamity's Aerialite progression is now available after the evil biome boss. Queen Bee and Deerclops are useful optional fights. Thorium adds Queen Jellyfish, Viscount and other pre-Skeletron content.",
       "gear": {
         "mage": [
           [
-            "Jungle armor",
+            "Blood Bath",
+            "Weapon",
+            "Calamity",
+            "Calamity magic option."
+          ],
+          [
+            "Shaderain Staff",
+            "Weapon",
+            "Calamity",
+            "Calamity magic option."
+          ],
+          [
+            "Space Gun",
+            "Weapon",
+            "Vanilla",
+            "Use with Meteor armor for the no-mana-cost combination."
+          ],
+          [
+            "Tradewinds",
+            "Weapon",
+            "Calamity",
+            "Calamity magic option."
+          ],
+          [
+            "Jelly Pond Wand",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Skeletron magic weapon."
+          ],
+          [
+            "Geyser Staff",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Skeletron magic weapon."
+          ],
+          [
+            "Aerospec armor",
             "Armor",
-            "Vanilla",
-            "Strong magic bonuses for this point in progression."
+            "Calamity",
+            "Calamity class-specific armor option for this tier."
           ],
           [
-            "Demon Scythe",
-            "Weapon",
-            "Vanilla",
-            "Dropped by Demons in the Underworld; powerful but takes practice."
-          ],
-          [
-            "Aqua Scepter",
-            "Weapon",
-            "Vanilla",
-            "Found in the Dungeon after Skeletron; listed here as a next-step target, not pre-Skeletron gear."
-          ],
-          [
-            "Mana Regeneration Band",
+            "Batholith Bangle",
             "Accessory",
-            "Vanilla",
-            "Crafted from a Band of Starpower and Band of Regeneration."
+            "Calamity",
+            "Magic-focused accessory listed for this stage."
           ]
         ],
         "melee": [
           [
-            "Blade of Grass",
+            "Aorta",
             "Weapon",
-            "Vanilla",
-            "Crafted with Jungle materials."
+            "Calamity",
+            "Calamity melee weapon listed for pre-Skeletron."
           ],
           [
-            "Malaise / Artery",
+            "Bladecrest Oathsword",
             "Weapon",
-            "Vanilla",
-            "Yoyos crafted from evil-biome materials."
+            "Calamity",
+            "Calamity melee weapon listed for pre-Skeletron."
           ],
           [
-            "Molten armor",
+            "Goldplume Spear",
+            "Weapon",
+            "Calamity",
+            "Calamity melee weapon listed for pre-Skeletron."
+          ],
+          [
+            "Perfect Dark / Vein Burster",
+            "Weapon",
+            "Calamity",
+            "Choose the option available for your world evil."
+          ],
+          [
+            "Wind Blade",
+            "Weapon",
+            "Calamity",
+            "Calamity melee weapon listed for pre-Skeletron."
+          ],
+          [
+            "Blooming Blade",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Skeletron melee weapon."
+          ],
+          [
+            "Pearl Pike",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Skeletron melee weapon."
+          ],
+          [
+            "Sparking Jelly Ball",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Skeletron melee weapon."
+          ],
+          [
+            "Tide Hunter armor",
             "Armor",
-            "Vanilla",
-            "Crafted from Hellstone; strong pre-Hardmode defense."
-          ],
-          [
-            "Feral Claws",
-            "Accessory",
-            "Vanilla",
-            "Jungle chest loot; melee speed."
+            "Thorium",
+            "Thorium armor set; its set bonus is ranged-focused, so it is not a melee priority."
           ]
         ],
         "ranger": [
           [
-            "Minishark",
+            "Aquashard Shotgun",
             "Weapon",
-            "Vanilla",
-            "Purchased from the Arms Dealer; pair with suitable bullets."
+            "Calamity",
+            "Pair with Musket Balls or Tungsten Bullets."
           ],
           [
-            "The Bee's Knees",
+            "Galeforce",
             "Weapon",
-            "Vanilla",
-            "Dropped by Queen Bee."
+            "Calamity",
+            "Calamity ranged weapon listed for pre-Skeletron."
           ],
           [
-            "Necro armor",
-            "Armor",
-            "Vanilla",
-            "Crafted from bones and Cobweb; ranged-focused."
+            "Firestorm Cannon",
+            "Weapon",
+            "Calamity",
+            "Calamity ranged weapon listed for pre-Skeletron."
           ],
           [
-            "Stinger Necklace",
-            "Accessory",
+            "Shadethrower",
+            "Weapon",
+            "Calamity",
+            "Calamity ranged weapon listed for pre-Skeletron."
+          ],
+          [
+            "P-TSL: Short Circuit",
+            "Weapon",
+            "Calamity",
+            "Calamity ranged weapon listed for pre-Skeletron."
+          ],
+          [
+            "Blooming Bow",
+            "Weapon",
             "Thorium",
-            "Thorium content varies by version; verify availability and recipe in Recipe Browser."
+            "Thorium pre-Skeletron ranged weapon."
+          ],
+          [
+            "Bramble Shot",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Skeletron ranged weapon."
+          ],
+          [
+            "Buccaneer's Blunderbuss",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Skeletron ranged weapon."
+          ],
+          [
+            "Shark Storm",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Skeletron ranged weapon."
+          ],
+          [
+            "Tide Hunter armor",
+            "Armor",
+            "Thorium",
+            "Thorium ranged armor: ranged crits release a slowing splash."
           ]
         ]
       }
@@ -200,145 +490,295 @@
     {
       "id": "pre-wall",
       "name": "Pre-Wall of Flesh",
-      "gate": "Skeletron defeated; prepare for the Underworld",
-      "note": "Finish useful pre-Hardmode exploration and collect class-specific upgrades before entering Hardmode.",
+      "gate": "Skeletron defeated; before Wall of Flesh",
+      "note": "Explore the Dungeon, Abyss and Brimstone Crag. Calamity's Slime God is a key pre-Hardmode progression boss. Thorium's Granite Energy Storm, Buried Champion, Star Scouter and Corpse Bloom are also listed before Wall of Flesh.",
       "gear": {
         "mage": [
+          [
+            "Abyssal Tome",
+            "Weapon",
+            "Calamity",
+            "Calamity magic weapon."
+          ],
+          [
+            "Eldritch Tome",
+            "Weapon",
+            "Calamity",
+            "Calamity magic weapon."
+          ],
+          [
+            "Night's Ray",
+            "Weapon",
+            "Calamity",
+            "Calamity magic weapon."
+          ],
           [
             "Demon Scythe",
             "Weapon",
             "Vanilla",
-            "Reliable piercing magic option from Underworld Demons."
+            "A strong vanilla option if you prefer it."
           ],
           [
-            "Water Bolt",
+            "Darksteel Broadsword",
             "Weapon",
-            "Vanilla",
-            "Found in the Dungeon; strong in enclosed spaces."
-          ],
-          [
-            "Meteor armor",
-            "Armor",
-            "Vanilla",
-            "Pairs especially well with the Space Gun."
-          ],
-          [
-            "Space Gun",
-            "Weapon",
-            "Vanilla",
-            "With Meteor armor, it has no mana cost."
+            "Thorium",
+            "Thorium item, but melee class; not a Mage recommendation."
           ]
         ],
         "melee": [
           [
-            "Night's Edge",
+            "Dark Lance",
             "Weapon",
-            "Vanilla",
-            "Crafted from several major pre-Hardmode swords."
+            "Calamity",
+            "Calamity melee option; listed with a caution because it is harder to use."
           ],
           [
-            "Cascade",
+            "Fractured Ark",
             "Weapon",
-            "Vanilla",
-            "Dropped by enemies in the Underworld."
+            "Calamity",
+            "Calamity melee weapon; does not benefit from melee speed bonuses."
           ],
           [
-            "Molten armor",
-            "Armor",
-            "Vanilla",
-            "High defense and melee bonuses."
+            "Goldplume Spear",
+            "Weapon",
+            "Calamity",
+            "Calamity melee option."
           ],
           [
-            "Obsidian Shield",
-            "Accessory",
-            "Vanilla",
-            "Knockback immunity and fire-blocking utility."
+            "Wind Blade",
+            "Weapon",
+            "Calamity",
+            "Calamity melee option."
+          ],
+          [
+            "Darksteel Broadsword",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Wall melee weapon."
+          ],
+          [
+            "Champion's Swift Blade",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Wall melee weapon."
+          ],
+          [
+            "Energy Storm Partisan",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Wall melee weapon."
+          ],
+          [
+            "Granite Reflector",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Wall melee weapon."
+          ],
+          [
+            "Star Trail",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Wall melee weapon."
           ]
         ],
         "ranger": [
           [
-            "Phoenix Blaster",
+            "Lunarian Bow",
             "Weapon",
-            "Vanilla",
-            "Crafted from a Handgun and Hellstone Bars."
+            "Calamity",
+            "Calamity ranged weapon listed for pre-Wall progression."
           ],
           [
-            "Hellwing Bow",
+            "Shadethrower",
             "Weapon",
-            "Vanilla",
-            "Found in Shadow Chests in the Underworld."
+            "Calamity",
+            "Calamity ranged weapon."
+          ],
+          [
+            "Archerfish",
+            "Weapon",
+            "Calamity",
+            "Use with Musket Balls or Tungsten Bullets."
+          ],
+          [
+            "Statigel armor",
+            "Armor",
+            "Calamity",
+            "Calamity armor option for this stage."
           ],
           [
             "Necro armor",
             "Armor",
             "Vanilla",
-            "Ranged damage and ammo conservation."
+            "Vanilla ranged armor option; Calamity changes its set bonus."
           ],
           [
-            "Molten Quiver",
-            "Accessory",
-            "Vanilla",
-            "Useful arrow-focused accessory crafted from quiver components."
+            "Eternal Night",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Wall ranged weapon."
+          ],
+          [
+            "Champion's Trifecta-Shot",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Wall ranged weapon."
+          ],
+          [
+            "Darksteel Crossbow",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Wall ranged weapon."
+          ],
+          [
+            "Granite Crossbow",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Wall ranged weapon."
+          ],
+          [
+            "Energy Storm Bolter",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Wall ranged weapon."
+          ],
+          [
+            "Phase Dart",
+            "Ammo",
+            "Thorium",
+            "Thorium ammunition option for this stage."
           ]
         ]
       }
     },
     {
-      "id": "early-hardmode",
-      "name": "Early Hardmode",
-      "gate": "Wall of Flesh defeated",
-      "note": "Break altars or use your chosen world progression, mine Hardmode ores, and upgrade armor and weapons. Recheck class setups after each mechanical boss.",
+      "id": "pre-mech",
+      "name": "Early Hardmode — Pre-mechanical bosses",
+      "gate": "Wall of Flesh defeated; before the first mechanical boss",
+      "note": "Explore the new Astral Infection and Hallow. Calamity recommends considering Queen Slime or Cryogen for gear and the Acid Rain progression. Thorium's Borean Strider and Fallen Beholder are notable encounters.",
       "gear": {
         "mage": [
           [
-            "Crystal Serpent",
+            "Death Valley Duster",
             "Weapon",
-            "Vanilla",
-            "Fishing in the Hallow."
+            "Calamity",
+            "Calamity magic weapon listed for pre-mechanical progression."
           ],
           [
-            "Sky Fracture",
+            "Meteor Staff",
             "Weapon",
-            "Vanilla",
-            "Crafted from magic materials including Souls of Light."
+            "Calamity",
+            "Calamity magic weapon listed for pre-mechanical progression."
           ],
           [
-            "Cobalt / Palladium armor",
-            "Armor",
-            "Vanilla",
-            "Early Hardmode ore armor; choose the mage headpiece."
+            "Poseidon",
+            "Weapon",
+            "Calamity",
+            "Calamity magic weapon listed for pre-mechanical progression."
           ],
           [
-            "Sorcerer Emblem",
+            "Shadowflame Hex Doll",
+            "Weapon",
+            "Calamity",
+            "Calamity magic weapon listed for pre-mechanical progression."
+          ],
+          [
+            "Brimrose Staff",
+            "Weapon",
+            "Calamity",
+            "Calamity magic weapon; listed for early Hardmode."
+          ],
+          [
+            "Mana Polarizer",
             "Accessory",
-            "Vanilla",
-            "Dropped by Wall of Flesh."
+            "Calamity",
+            "Magic-focused accessory."
+          ],
+          [
+            "Lodestone armor",
+            "Armor",
+            "Thorium",
+            "Thorium armor is a melee-oriented set; not a Mage pick."
+          ],
+          [
+            "Shadowflame Staff",
+            "Weapon",
+            "Thorium",
+            "Thorium magic option retained from earlier tiers."
           ]
         ],
         "melee": [
           [
+            "Bananarang",
+            "Weapon",
+            "Calamity",
+            "Calamity weapon listed for pre-mechanical progression."
+          ],
+          [
+            "Chain Guillotines",
+            "Weapon",
+            "Calamity",
+            "Calamity melee weapon."
+          ],
+          [
+            "Clam Crusher",
+            "Weapon",
+            "Calamity",
+            "Calamity melee weapon; better against single targets."
+          ],
+          [
+            "Comet Quasher",
+            "Weapon",
+            "Calamity",
+            "Calamity melee weapon; good against multi-hit/worm targets."
+          ],
+          [
             "Shadowflame Knife",
             "Weapon",
-            "Vanilla",
-            "Dropped by Goblin Warlock during the Hardmode Goblin Army."
+            "Calamity",
+            "Calamity melee weapon."
           ],
           [
-            "Dao of Pow",
+            "Storm Saber",
             "Weapon",
-            "Vanilla",
-            "Crafted from Hardmode materials."
+            "Calamity",
+            "Calamity melee weapon."
           ],
           [
-            "Adamantite / Titanium armor",
+            "Glacier",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-mechanical melee weapon."
+          ],
+          [
+            "Executioner",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-mechanical melee weapon."
+          ],
+          [
+            "Back Stabber",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-mechanical melee weapon."
+          ],
+          [
+            "Lodestone Claymore",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-mechanical melee weapon."
+          ],
+          [
+            "Lodestone armor",
             "Armor",
-            "Vanilla",
-            "Choose the melee helmet."
+            "Thorium",
+            "Thorium melee armor set for this stage."
           ],
           [
-            "Warrior Emblem",
+            "Power Glove",
             "Accessory",
-            "Vanilla",
-            "Dropped by Wall of Flesh."
+            "Calamity",
+            "Useful melee accessory option."
           ]
         ],
         "ranger": [
@@ -346,25 +786,73 @@
             "Daedalus Stormbow",
             "Weapon",
             "Vanilla",
-            "Dropped by Hallowed Mimics."
+            "A vanilla option retained as a strong alternative."
           ],
           [
-            "Onyx Blaster",
+            "Dart Pistol / Dart Rifle",
+            "Weapon",
+            "Calamity",
+            "Calamity class setup ranged options."
+          ],
+          [
+            "Needler",
+            "Weapon",
+            "Calamity",
+            "Calamity ranged weapon; use Endless Musket Pouch."
+          ],
+          [
+            "Polaris Parrotfish",
+            "Weapon",
+            "Calamity",
+            "Calamity ranged weapon; requires careful use."
+          ],
+          [
+            "Uzi",
             "Weapon",
             "Vanilla",
-            "Crafted from a Shotgun and Hardmode materials."
+            "Vanilla ranged option."
           ],
           [
-            "Adamantite / Titanium armor",
-            "Armor",
-            "Vanilla",
-            "Choose the ranged helmet."
+            "Glacial Sting",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-mechanical ranged weapon."
           ],
           [
-            "Ranger Emblem",
-            "Accessory",
-            "Vanilla",
-            "Dropped by Wall of Flesh."
+            "Lodestone Bow",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-mechanical ranged weapon."
+          ],
+          [
+            "Valadium Bow",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-mechanical ranged weapon."
+          ],
+          [
+            "Tommy Gun",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-mechanical ranged weapon."
+          ],
+          [
+            "Obliterator",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-mechanical ranged weapon."
+          ],
+          [
+            "Armor Bane",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-mechanical ranged weapon."
+          ],
+          [
+            "Bullet Storm",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-mechanical ranged weapon."
           ]
         ]
       }
@@ -373,58 +861,106 @@
       "id": "post-mech",
       "name": "After the mechanical bosses",
       "gate": "All three mechanical bosses defeated",
-      "note": "Hallowed gear and class-specific drops open up. Calamity progression adds more optional encounters around this point.",
+      "note": "Calamity's class guide breaks early Hardmode into post-mechanical boss checkpoints. Calamitas Clone becomes available before Plantera. The Thorium guide's pre-Lunar tier includes later content such as Plantera and Golem.",
       "gear": {
         "mage": [
           [
-            "Crystal Storm",
+            "Brimrose Staff",
             "Weapon",
-            "Vanilla",
-            "Crafted at a Mythril or Orichalcum Anvil."
+            "Calamity",
+            "Calamity magic weapon."
           ],
           [
-            "Spirit Flame",
+            "R-GSS: Vulcan",
             "Weapon",
-            "Vanilla",
-            "Found through Hardmode desert spirit materials."
+            "Calamity",
+            "Calamity magic weapon."
           ],
           [
-            "Hallowed armor",
+            "Snowstorm Staff",
+            "Weapon",
+            "Calamity",
+            "Calamity magic weapon; useful against multi-hit targets."
+          ],
+          [
+            "Unholy Trident",
+            "Weapon",
+            "Calamity",
+            "Calamity magic weapon."
+          ],
+          [
+            "Frigidflash Bolt",
+            "Weapon",
+            "Calamity",
+            "Calamity magic weapon for later mechanical progression."
+          ],
+          [
+            "Ion Blaster",
+            "Weapon",
+            "Calamity",
+            "Calamity magic weapon for later mechanical progression."
+          ],
+          [
+            "Apprentice armor",
             "Armor",
-            "Vanilla",
-            "Use the mage headpiece."
+            "Calamity",
+            "Magic-focused armor option listed in early Hardmode."
           ],
           [
-            "Celestial Cuffs",
+            "Mana Polarizer",
             "Accessory",
-            "Vanilla",
-            "Improves mana pickup and maximum mana."
+            "Calamity",
+            "Magic-focused accessory."
           ]
         ],
         "melee": [
           [
-            "True Night's Edge",
+            "Darklight Greatsword",
             "Weapon",
-            "Vanilla",
-            "Upgrade Night's Edge with mechanical-boss materials."
+            "Calamity",
+            "Calamity melee weapon listed after mechanical progression advances."
           ],
           [
-            "Light Disc",
+            "Inferna Cutter",
             "Weapon",
-            "Vanilla",
-            "Craft multiple discs for sustained throwing damage."
+            "Calamity",
+            "Calamity melee weapon; effective against multi-hit targets."
           ],
           [
-            "Hallowed armor",
-            "Armor",
-            "Vanilla",
-            "Use the melee helmet."
+            "Majestic Guard",
+            "Weapon",
+            "Calamity",
+            "Calamity melee weapon; listed with Power Glove synergy."
           ],
           [
-            "Fire Gauntlet",
-            "Accessory",
-            "Vanilla",
-            "Melee speed and damage utility."
+            "Starnight Lance",
+            "Weapon",
+            "Calamity",
+            "Calamity melee weapon."
+          ],
+          [
+            "Chain Guillotines",
+            "Weapon",
+            "Calamity",
+            "Remain a valid option from earlier Hardmode."
+          ],
+          [
+            "The Sea Mine",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-mechanical melee option."
+          ],
+          [
+            "Lodestone Breaker",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-mechanical melee option."
+          ],
+          [
+            "The Juggernaut",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-mechanical melee option."
           ]
         ],
         "ranger": [
@@ -432,265 +968,693 @@
             "Megashark",
             "Weapon",
             "Vanilla",
-            "Crafted with the Minishark, shark fins, illegal gun parts, and Souls of Might."
+            "Vanilla ranged option also listed in Calamity progression."
+          ],
+          [
+            "Buzzkill",
+            "Weapon",
+            "Calamity",
+            "Calamity ranged weapon; requires careful use."
+          ],
+          [
+            "Flak Toxicannon",
+            "Weapon",
+            "Calamity",
+            "Calamity ranged weapon."
+          ],
+          [
+            "Hellborn",
+            "Weapon",
+            "Calamity",
+            "Calamity ranged weapon; listed with a usage caution."
+          ],
+          [
+            "Phantom Phoenix",
+            "Weapon",
+            "Calamity",
+            "Calamity ranged weapon."
+          ],
+          [
+            "Glacial Sting",
+            "Weapon",
+            "Thorium",
+            "Thorium ranged option from early Hardmode."
+          ],
+          [
+            "Lodestone Bow",
+            "Weapon",
+            "Thorium",
+            "Thorium ranged option."
+          ],
+          [
+            "Valadium Bow",
+            "Weapon",
+            "Thorium",
+            "Thorium ranged option."
+          ],
+          [
+            "Tommy Gun",
+            "Weapon",
+            "Thorium",
+            "Thorium ranged option."
+          ],
+          [
+            "Obliterator",
+            "Weapon",
+            "Thorium",
+            "Thorium ranged option."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pre-plantera",
+      "name": "Pre-Plantera",
+      "gate": "All mechanical bosses defeated; before Plantera",
+      "note": "Calamitas Clone is available in this tier. Chlorophyte and Hallowed gear become available. Thorium's guide places its pre-Lunar equipment tier after Plantera, Golem and several optional bosses, so those Thorium items are intentionally not moved earlier.",
+      "gear": {
+        "mage": [
+          [
+            "Gleaming Magnolia",
+            "Weapon",
+            "Calamity",
+            "Calamity magic weapon listed for pre-Plantera."
+          ],
+          [
+            "Shadecrystal Barrage",
+            "Weapon",
+            "Calamity",
+            "Calamity magic weapon listed for pre-Plantera."
+          ],
+          [
+            "SHPC",
+            "Weapon",
+            "Calamity",
+            "Use with Souls of Sight as recommended by the class guide."
+          ],
+          [
+            "Venom Staff",
+            "Weapon",
+            "Calamity",
+            "Calamity magic weapon."
+          ],
+          [
+            "Chlorophyte armor",
+            "Armor",
+            "Calamity",
+            "Magic armor option for this stage."
+          ],
+          [
+            "Brimflame armor",
+            "Armor",
+            "Calamity",
+            "Calamity magic armor option."
+          ],
+          [
+            "Celestial Emblem",
+            "Accessory",
+            "Calamity",
+            "Magic damage accessory option."
+          ]
+        ],
+        "melee": [
+          [
+            "Biome Blade",
+            "Weapon",
+            "Calamity",
+            "Calamity melee weapon; multiple attunements are viable."
+          ],
+          [
+            "Chlorophyte Partisan",
+            "Weapon",
+            "Calamity",
+            "Calamity melee weapon."
+          ],
+          [
+            "Darklight Greatsword",
+            "Weapon",
+            "Calamity",
+            "Calamity melee weapon."
+          ],
+          [
+            "Pwnagehammer",
+            "Weapon",
+            "Calamity",
+            "Calamity melee weapon."
+          ],
+          [
+            "True Excalibur",
+            "Weapon",
+            "Calamity",
+            "Calamity class setup option; requires careful use."
+          ],
+          [
+            "Chlorophyte armor",
+            "Armor",
+            "Calamity",
+            "Calamity class setup option."
+          ],
+          [
+            "Turtle armor",
+            "Armor",
+            "Vanilla",
+            "Vanilla melee/defense option."
+          ],
+          [
+            "Mechanical Glove",
+            "Accessory",
+            "Calamity",
+            "Melee accessory option."
+          ]
+        ],
+        "ranger": [
+          [
+            "Animosity",
+            "Weapon",
+            "Calamity",
+            "Calamity ranged weapon."
           ],
           [
             "Chlorophyte Shotbow",
             "Weapon",
             "Vanilla",
-            "Crafted from Chlorophyte Bars."
+            "Vanilla option included in the Calamity class guide."
+          ],
+          [
+            "Hellborn",
+            "Weapon",
+            "Calamity",
+            "Calamity ranged weapon; requires careful use."
+          ],
+          [
+            "Pulse Bow",
+            "Weapon",
+            "Calamity",
+            "Calamity ranged weapon; can be difficult to obtain."
+          ],
+          [
+            "Chlorophyte armor",
+            "Armor",
+            "Calamity",
+            "Calamity class setup option."
           ],
           [
             "Hallowed armor",
             "Armor",
             "Vanilla",
-            "Use the ranged helmet."
+            "Vanilla alternative."
           ],
           [
             "Magic Quiver",
             "Accessory",
             "Vanilla",
             "Useful for bow-focused builds."
+          ],
+          [
+            "Ranger Emblem",
+            "Accessory",
+            "Vanilla",
+            "Ranged damage accessory."
           ]
         ]
       }
     },
     {
-      "id": "plantera",
-      "name": "After Plantera",
-      "gate": "Plantera defeated",
-      "note": "Dungeon and Temple progression open up. Calamity adds additional boss and biome equipment options.",
+      "id": "pre-golem",
+      "name": "After Plantera — Pre-Golem",
+      "gate": "Plantera defeated; before Golem",
+      "note": "Perennial Ore appears. Calamity recommends exploring the Dungeon, fighting Great Sand Shark, Leviathan and Anahita, and Astrum Aureus before Golem. Thorium's pre-Lunar gear tier is now relevant.",
       "gear": {
         "mage": [
           [
-            "Razorblade Typhoon",
+            "Alula Australis",
             "Weapon",
-            "Vanilla",
-            "Dropped by Duke Fishron."
+            "Calamity",
+            "Calamity magic weapon listed for pre-Golem."
           ],
           [
-            "Inferno Fork",
+            "Primordial Earth",
             "Weapon",
-            "Vanilla",
-            "Dropped by Diabolists in the post-Plantera Dungeon."
+            "Calamity",
+            "Calamity magic weapon listed for pre-Golem."
+          ],
+          [
+            "Rainbow Gun",
+            "Weapon",
+            "Calamity",
+            "Support weapon listed for this stage."
+          ],
+          [
+            "SHPC",
+            "Weapon",
+            "Calamity",
+            "Calamity magic weapon; recommended with Souls of Sight."
+          ],
+          [
+            "Undine's Retribution",
+            "Weapon",
+            "Calamity",
+            "Calamity magic weapon."
+          ],
+          [
+            "Wasp Gun",
+            "Weapon",
+            "Calamity",
+            "Use with Mana Regeneration Potions rather than Mana Potions, as noted in the guide."
           ],
           [
             "Spectre armor",
             "Armor",
             "Vanilla",
-            "Choose the hood for healing or mask for damage."
+            "Vanilla mage armor option."
           ],
           [
-            "Celestial Emblem",
-            "Accessory",
-            "Vanilla",
-            "Upgraded magic damage and pickup range."
+            "Brimflame armor",
+            "Armor",
+            "Calamity",
+            "Calamity mage armor option."
           ]
         ],
         "melee": [
           [
-            "Terra Blade",
+            "Ark of the Ancients",
             "Weapon",
-            "Vanilla",
-            "Crafted from upgraded sword components."
+            "Calamity",
+            "Calamity melee weapon listed for pre-Golem."
           ],
           [
-            "Possessed Hatchet",
+            "Blighted Cleaver",
             "Weapon",
-            "Vanilla",
-            "Dropped by Golem."
+            "Calamity",
+            "Calamity melee weapon listed for pre-Golem."
           ],
           [
-            "Turtle armor",
+            "Botanic Piercer",
+            "Weapon",
+            "Calamity",
+            "Calamity melee weapon listed for pre-Golem."
+          ],
+          [
+            "Hellkite",
+            "Weapon",
+            "Calamity",
+            "Calamity melee weapon listed for pre-Golem."
+          ],
+          [
+            "Vampire Knives",
+            "Weapon",
+            "Vanilla",
+            "Support/healing option; Crimson Key is needed."
+          ],
+          [
+            "Chlorophyte armor",
             "Armor",
-            "Vanilla",
-            "High defense and melee set bonus."
+            "Calamity",
+            "Calamity class setup option."
           ],
           [
-            "Warrior Emblem",
+            "Mechanical Glove",
             "Accessory",
-            "Vanilla",
-            "Continue using or upgrade as desired."
+            "Calamity",
+            "Melee accessory option."
+          ],
+          [
+            "Terrarium Saber",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Lunar weapon; later-tier option."
           ]
         ],
         "ranger": [
           [
-            "Tsunami",
+            "Bladedge Railbow",
             "Weapon",
-            "Vanilla",
-            "Dropped by Duke Fishron."
+            "Calamity",
+            "Calamity ranged weapon listed for pre-Golem."
           ],
           [
-            "Vortex Beater",
+            "Blossom Flux",
             "Weapon",
-            "Vanilla",
-            "Crafted from Luminite and Vortex Fragments after Moon Lord; future target."
+            "Calamity",
+            "Calamity ranged weapon; difficult to obtain."
+          ],
+          [
+            "Hydra",
+            "Weapon",
+            "Calamity",
+            "Calamity ranged weapon."
+          ],
+          [
+            "Megalodon",
+            "Weapon",
+            "Calamity",
+            "Calamity ranged weapon."
+          ],
+          [
+            "Wildfire Bloom",
+            "Weapon",
+            "Calamity",
+            "Calamity ranged weapon."
           ],
           [
             "Shroomite armor",
             "Armor",
             "Vanilla",
-            "Crafted from Shroomite Bars; select the helmet matching your weapon type."
+            "Vanilla ranged armor option."
           ],
           [
-            "Sniper Scope",
+            "Deadshot Brooch",
             "Accessory",
-            "Vanilla",
-            "Ranged damage and zoom utility."
+            "Calamity",
+            "Calamity ranged accessory option."
+          ],
+          [
+            "Illumite Shotbow",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Lunar ranged weapon."
+          ],
+          [
+            "Shroomachine Gun",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Lunar ranged weapon."
+          ],
+          [
+            "Illumite Blaster",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Lunar ranged weapon."
           ]
         ]
       }
     },
     {
-      "id": "moon-lord",
-      "name": "After Moon Lord",
-      "gate": "Moon Lord defeated",
-      "note": "Luminite and pillar fragments unlock major upgrades. Calamity's post-Moon Lord progression continues far beyond vanilla endgame.",
+      "id": "post-golem",
+      "name": "After Golem — Pre-Lunar",
+      "gate": "Golem defeated; before Lunatic Cultist and Moon Lord",
+      "note": "Calamity adds Plague enemies and Scoria Ore. Continue with the remaining Calamity optional bosses and events. Thorium's Illumite and Dread equipment belongs around its pre-Lunar tier.",
       "gear": {
         "mage": [
           [
-            "Nebula Blaze",
+            "Alula Australis",
             "Weapon",
-            "Vanilla",
-            "Crafted from Nebula Fragments."
+            "Calamity",
+            "Calamity magic weapon from the prior tier remains an option."
           ],
           [
-            "Last Prism",
+            "Bat Scepter",
             "Weapon",
-            "Vanilla",
-            "Dropped by Moon Lord."
+            "Calamity",
+            "Calamity magic weapon listed post-Golem."
           ],
           [
-            "Nebula armor",
+            "Charged Blaster Cannon",
+            "Weapon",
+            "Calamity",
+            "Calamity magic weapon listed post-Golem."
+          ],
+          [
+            "Razorpine",
+            "Weapon",
+            "Calamity",
+            "Calamity magic weapon listed post-Golem."
+          ],
+          [
+            "Wingman",
+            "Weapon",
+            "Calamity",
+            "Calamity magic weapon listed post-Golem."
+          ],
+          [
+            "Dread armor",
             "Armor",
-            "Vanilla",
-            "Magic-focused endgame vanilla armor."
+            "Thorium",
+            "Thorium pre-Lunar armor set."
           ],
           [
-            "Celestial Cuffs",
-            "Accessory",
-            "Vanilla",
-            "Mana sustain option."
+            "Ancient Flame",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Primordials magic weapon; late-tier option."
           ]
         ],
         "melee": [
           [
-            "Solar Eruption",
+            "Aegis Blade",
             "Weapon",
-            "Vanilla",
-            "Crafted from Solar Fragments."
+            "Calamity",
+            "Calamity melee weapon listed post-Golem."
           ],
           [
-            "Daybreak",
+            "Christmas Tree Sword",
             "Weapon",
-            "Vanilla",
-            "Crafted from Solar Fragments."
+            "Calamity",
+            "Calamity melee weapon listed post-Golem."
           ],
           [
-            "Solar Flare armor",
+            "Fallen Paladin's Hammer",
+            "Weapon",
+            "Calamity",
+            "Calamity melee weapon listed post-Golem."
+          ],
+          [
+            "Lucrecia",
+            "Weapon",
+            "Calamity",
+            "Calamity melee weapon listed post-Golem."
+          ],
+          [
+            "Omniblade",
+            "Weapon",
+            "Calamity",
+            "Calamity melee weapon; listed with a usage caution."
+          ],
+          [
+            "Beetle armor",
             "Armor",
             "Vanilla",
-            "Vanilla endgame melee armor."
+            "Vanilla melee armor option."
           ],
           [
-            "Fire Gauntlet",
-            "Accessory",
-            "Vanilla",
-            "Melee-focused accessory."
+            "Hydrothermic armor",
+            "Armor",
+            "Calamity",
+            "Calamity armor option."
+          ],
+          [
+            "The Black Blade",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Lunar melee weapon."
+          ],
+          [
+            "Sol-Scorched Slab",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Lunar melee weapon."
+          ],
+          [
+            "Illumite Spear",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Lunar melee weapon."
+          ],
+          [
+            "Mantis Shrimp Punch",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Lunar melee weapon."
           ]
         ],
         "ranger": [
           [
-            "Phantasm",
+            "Electrosphere Launcher",
             "Weapon",
-            "Vanilla",
-            "Crafted from Vortex Fragments."
+            "Calamity",
+            "Calamity ranged weapon listed post-Golem; use the matching Rocket III ammunition."
           ],
           [
-            "S.D.M.G.",
+            "Snowman Cannon",
             "Weapon",
             "Vanilla",
-            "Dropped by Moon Lord."
+            "Use with Cluster Rocket I as recommended in the Calamity guide."
           ],
           [
-            "Vortex armor",
+            "The Black Bow",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Lunar ranged weapon."
+          ],
+          [
+            "Illumite Shotbow",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Lunar ranged weapon."
+          ],
+          [
+            "Shroomachine Gun",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Lunar ranged weapon."
+          ],
+          [
+            "Illumite Blaster",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Lunar ranged weapon."
+          ],
+          [
+            "Trench Spitter",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Lunar ranged weapon."
+          ],
+          [
+            "Illumite Barrager",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Lunar ranged weapon."
+          ],
+          [
+            "Illumite armor",
             "Armor",
-            "Vanilla",
-            "Vanilla endgame ranged armor."
-          ],
-          [
-            "Sniper Scope",
-            "Accessory",
-            "Vanilla",
-            "Ranged damage and zoom utility."
+            "Thorium",
+            "Thorium ranged armor option."
           ]
         ]
       }
     },
     {
-      "id": "calamity-endgame",
-      "name": "Calamity post-Moon Lord",
-      "gate": "Continue through Calamity's post-Moon Lord bosses",
-      "note": "This tier is intentionally a planning checkpoint rather than a fixed loadout. Calamity has many version-sensitive gear changes; use the current class-setup guide and Recipe Browser for the exact next upgrade in your installed version.",
+      "id": "post-moon-lord",
+      "name": "Post-Moon Lord — Calamity endgame",
+      "gate": "Moon Lord defeated; continue through Calamity's endgame",
+      "note": "This is where Calamity progression continues far beyond vanilla. Treat the boss order and gear as version-sensitive; verify the next exact upgrade with Recipe Browser and the current class-setup guide. Thorium's Primordials are its final major encounter.",
       "gear": {
         "mage": [
           [
-            "Auric Tesla armor",
-            "Armor",
-            "Calamity",
-            "Late-game Calamity mage armor target; confirm current recipe in-game."
-          ],
-          [
-            "Calamity mage weapon upgrades",
+            "Terrarium Sage Staff",
             "Weapon",
-            "Calamity",
-            "Use the current class setup guide for your next boss-specific weapon."
+            "Thorium",
+            "Thorium pre-Primordials magic weapon."
           ],
           [
-            "Class damage accessories",
-            "Accessory",
-            "Calamity",
-            "Re-evaluate accessory slots after each major boss."
+            "Ancient Flame",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Primordials magic weapon."
+          ],
+          [
+            "Ancient Frost",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Primordials magic weapon."
+          ],
+          [
+            "Ancient Spark",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Primordials magic weapon."
+          ],
+          [
+            "Ancient Light",
+            "Weapon",
+            "Thorium",
+            "Thorium expert-mode pre-Primordials magic weapon."
+          ],
+          [
+            "Pyromancer armor",
+            "Armor",
+            "Thorium",
+            "Thorium endgame magic armor; use the Pyromancer's Cowl."
           ]
         ],
         "melee": [
           [
-            "Auric Tesla armor",
-            "Armor",
-            "Calamity",
-            "Late-game Calamity melee armor target; confirm current recipe in-game."
-          ],
-          [
-            "Calamity melee weapon upgrades",
+            "Terrarium Saber",
             "Weapon",
-            "Calamity",
-            "Use the current class setup guide for your next boss-specific weapon."
+            "Thorium",
+            "Thorium pre-Primordials melee weapon."
           ],
           [
-            "Class damage accessories",
-            "Accessory",
-            "Calamity",
-            "Re-evaluate accessory slots after each major boss."
+            "Terrarium Spear",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Primordials melee weapon."
+          ],
+          [
+            "Terrarium Hyper Disc",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Primordials melee weapon."
+          ],
+          [
+            "Ocean's Judgement",
+            "Weapon",
+            "Thorium",
+            "Thorium endgame melee weapon after Primordials."
+          ],
+          [
+            "Seven Seas Devastator",
+            "Weapon",
+            "Thorium",
+            "Thorium endgame melee weapon after Primordials."
+          ],
+          [
+            "Tide Turner armor",
+            "Armor",
+            "Thorium",
+            "Thorium endgame melee armor; use the Depth-Helmet."
           ]
         ],
         "ranger": [
           [
-            "Auric Tesla armor",
-            "Armor",
-            "Calamity",
-            "Late-game Calamity ranged armor target; confirm current recipe in-game."
-          ],
-          [
-            "Calamity ranged weapon upgrades",
+            "Terrarium Longbow",
             "Weapon",
-            "Calamity",
-            "Use the current class setup guide for your next boss-specific weapon."
+            "Thorium",
+            "Thorium pre-Primordials ranged weapon."
           ],
           [
-            "Class damage accessories",
-            "Accessory",
-            "Calamity",
-            "Re-evaluate accessory slots after each major boss."
+            "Terrarium Pulse Rifle",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Primordials ranged weapon."
+          ],
+          [
+            "Terrarium Bomber",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Primordials ranged weapon."
+          ],
+          [
+            "Omni-Cannon",
+            "Weapon",
+            "Thorium",
+            "Thorium endgame ranged weapon after Primordials."
+          ],
+          [
+            "Omni-Bow",
+            "Weapon",
+            "Thorium",
+            "Thorium endgame ranged weapon after Primordials."
+          ],
+          [
+            "The Javelin",
+            "Weapon",
+            "Thorium",
+            "Thorium endgame ranged weapon after Primordials."
+          ],
+          [
+            "Wyrm Decimator",
+            "Weapon",
+            "Thorium",
+            "Thorium endgame ranged weapon after Primordials."
+          ],
+          [
+            "Assassin armor",
+            "Armor",
+            "Thorium",
+            "Thorium endgame ranged armor."
           ]
         ]
       }
