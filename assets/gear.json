@@ -1,6 +1,6 @@
 {
-  "version": "0.2.0",
-  "title": "Terraria Progression Hub",
+  "version": "0.3.2",
+  "title": "Terraria Calamity + Thorium Progression",
   "classes": {
     "mage": {
       "name": "Mage",
@@ -36,43 +36,50 @@
             "Flurry",
             "Weapon",
             "Thorium",
-            "Thorium magic weapon listed for the pre-boss tier."
+            "Thorium magic weapon listed for the pre-boss tier.",
+            "https://thoriummod.wiki.gg/wiki/Flurry"
           ],
           [
             "Ice Cube",
             "Weapon",
             "Thorium",
-            "Thorium magic weapon listed for the pre-boss tier."
+            "Thorium magic weapon listed for the pre-boss tier.",
+            "https://thoriummod.wiki.gg/wiki/Ice_Cube"
           ],
           [
             "Opal Staff",
             "Weapon",
             "Thorium",
-            "Craft or obtain using the Thorium progression route."
+            "Craft or obtain using the Thorium progression route.",
+            "https://thoriummod.wiki.gg/wiki/Opal_Staff"
           ],
           [
             "Aquamarine Staff",
             "Weapon",
             "Thorium",
-            "Thorium pre-boss magic option."
+            "Thorium pre-boss magic option.",
+            "https://thoriummod.wiki.gg/wiki/Aquamarine_Staff"
           ],
           [
             "Thorium Staff",
             "Weapon",
             "Thorium",
-            "Thorium pre-boss magic option."
+            "Thorium pre-boss magic option.",
+            "https://thoriummod.wiki.gg/wiki/Thorium_Staff"
           ],
           [
             "Enchanted Staff",
             "Weapon",
             "Thorium",
-            "Thorium pre-boss magic option."
+            "Thorium pre-boss magic option.",
+            "https://thoriummod.wiki.gg/wiki/Enchanted_Staff"
           ],
           [
             "Spirit Glyph",
             "Accessory",
             "Calamity",
-            "Calamity magic/general utility option listed in early progression."
+            "Calamity magic/general utility option listed in early progression.",
+            "https://calamitymod.wiki.gg/wiki/Spirit_Glyph"
           ]
         ],
         "melee": [
@@ -80,43 +87,50 @@
             "Ice Lance",
             "Weapon",
             "Thorium",
-            "Thorium pre-boss melee weapon."
+            "Thorium pre-boss melee weapon.",
+            "https://thoriummod.wiki.gg/wiki/Ice_Lance"
           ],
           [
             "The Snowball",
             "Weapon",
             "Thorium",
-            "Thorium pre-boss melee weapon."
+            "Thorium pre-boss melee weapon.",
+            "https://thoriummod.wiki.gg/wiki/The_Snowball"
           ],
           [
             "Cold Front",
             "Weapon",
             "Thorium",
-            "Thorium pre-boss melee weapon."
+            "Thorium pre-boss melee weapon.",
+            "https://thoriummod.wiki.gg/wiki/Cold_Front"
           ],
           [
             "Coral Slasher",
             "Weapon",
             "Thorium",
-            "Thorium pre-boss melee weapon."
+            "Thorium pre-boss melee weapon.",
+            "https://thoriummod.wiki.gg/wiki/Coral_Slasher"
           ],
           [
             "Coral Polearm",
             "Weapon",
             "Thorium",
-            "Thorium pre-boss melee weapon."
+            "Thorium pre-boss melee weapon.",
+            "https://thoriummod.wiki.gg/wiki/Coral_Polearm"
           ],
           [
             "Red Hourglass",
             "Weapon",
             "Thorium",
-            "Thorium pre-boss melee weapon."
+            "Thorium pre-boss melee weapon.",
+            "https://thoriummod.wiki.gg/wiki/Red_Hourglass"
           ],
           [
             "Ruby Ring",
             "Accessory",
             "Thorium",
-            "Thorium pre-boss accessory."
+            "Thorium pre-boss accessory.",
+            "https://thoriummod.wiki.gg/wiki/Ruby_Ring"
           ]
         ],
         "ranger": [
@@ -124,43 +138,50 @@
             "Frost Fury",
             "Weapon",
             "Thorium",
-            "Thorium pre-boss ranged weapon."
+            "Thorium pre-boss ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Frost_Fury"
           ],
           [
             "Coral Crossbow",
             "Weapon",
             "Thorium",
-            "Thorium pre-boss ranged weapon."
+            "Thorium pre-boss ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Coral_Crossbow"
           ],
           [
             "Thorium Bow",
             "Weapon",
             "Thorium",
-            "Thorium pre-boss ranged weapon."
+            "Thorium pre-boss ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Thorium_Bow"
           ],
           [
             "Thorium Revolver",
             "Weapon",
             "Thorium",
-            "Thorium pre-boss ranged weapon."
+            "Thorium pre-boss ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Thorium_Revolver"
           ],
           [
             "Trapper",
             "Weapon",
             "Thorium",
-            "Thorium pre-boss ranged weapon."
+            "Thorium pre-boss ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Trapper"
           ],
           [
             "Webgun",
             "Weapon",
             "Thorium",
-            "Thorium pre-boss ranged weapon."
+            "Thorium pre-boss ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Webgun"
           ],
           [
             "Icy Arrow / Talon Arrow",
             "Ammo",
             "Thorium",
-            "Thorium ammunition options listed for early ranged progression."
+            "Thorium ammunition options listed for early ranged progression.",
+            "https://thoriummod.wiki.gg/wiki/Special:Search?search=Icy%20Arrow%20/%20Talon%20Arrow"
           ]
         ]
       }
@@ -176,49 +197,57 @@
             "Abyssal Tome",
             "Weapon",
             "Calamity",
-            "Calamity magic weapon available in pre-Wall progression."
+            "Calamity magic weapon available in pre-Wall progression.",
+            "https://calamitymod.wiki.gg/wiki/Abyssal_Tome"
           ],
           [
             "Blood Bath",
             "Weapon",
             "Calamity",
-            "Calamity magic weapon listed for this tier."
+            "Calamity magic weapon listed for this tier.",
+            "https://calamitymod.wiki.gg/wiki/Blood_Bath"
           ],
           [
             "Shaderain Staff",
             "Weapon",
             "Calamity",
-            "Calamity magic weapon listed before Skeletron."
+            "Calamity magic weapon listed before Skeletron.",
+            "https://calamitymod.wiki.gg/wiki/Shaderain_Staff"
           ],
           [
             "Tradewinds",
             "Weapon",
             "Calamity",
-            "Calamity magic weapon listed before Skeletron."
+            "Calamity magic weapon listed before Skeletron.",
+            "https://calamitymod.wiki.gg/wiki/Tradewinds"
           ],
           [
             "Shadowflame Staff",
             "Weapon",
             "Thorium",
-            "Thorium mid-pre-Hardmode magic weapon."
+            "Thorium mid-pre-Hardmode magic weapon.",
+            "https://thoriummod.wiki.gg/wiki/Shadowflame_Staff"
           ],
           [
             "Detached Blaster",
             "Weapon",
             "Thorium",
-            "Thorium mid-pre-Hardmode magic weapon."
+            "Thorium mid-pre-Hardmode magic weapon.",
+            "https://thoriummod.wiki.gg/wiki/Detached_Blaster"
           ],
           [
             "Dark Tome",
             "Weapon",
             "Thorium",
-            "Thorium mid-pre-Hardmode magic weapon."
+            "Thorium mid-pre-Hardmode magic weapon.",
+            "https://thoriummod.wiki.gg/wiki/Dark_Tome"
           ],
           [
             "Mana Bauble",
             "Accessory",
             "Thorium",
-            "Thorium magic accessory for this stage."
+            "Thorium magic accessory for this stage.",
+            "https://thoriummod.wiki.gg/wiki/Mana_Bauble"
           ]
         ],
         "melee": [
@@ -226,37 +255,43 @@
             "Seashine Sword",
             "Weapon",
             "Calamity",
-            "Calamity early progression melee weapon."
+            "Calamity early progression melee weapon.",
+            "https://calamitymod.wiki.gg/wiki/Seashine_Sword"
           ],
           [
             "Urchin Mace",
             "Weapon",
             "Calamity",
-            "Calamity weapon; particularly useful against multi-hit targets."
+            "Calamity weapon; particularly useful against multi-hit targets.",
+            "https://calamitymod.wiki.gg/wiki/Urchin_Mace"
           ],
           [
             "Trimarang",
             "Weapon",
             "Calamity",
-            "Calamity class-setup option for this stage."
+            "Calamity class-setup option for this stage.",
+            "https://calamitymod.wiki.gg/wiki/Trimarang"
           ],
           [
             "Phaseblade",
             "Weapon",
             "Thorium",
-            "Thorium mid-pre-Hardmode melee weapon."
+            "Thorium mid-pre-Hardmode melee weapon.",
+            "https://thoriummod.wiki.gg/wiki/Phaseblade"
           ],
           [
             "Leather Sheath",
             "Accessory",
             "Thorium",
-            "Thorium melee accessory listed for this tier."
+            "Thorium melee accessory listed for this tier.",
+            "https://thoriummod.wiki.gg/wiki/Leather_Sheath"
           ],
           [
             "Ruby Ring",
             "Accessory",
             "Thorium",
-            "Thorium accessory; remains an option from the earlier tier."
+            "Thorium accessory; remains an option from the earlier tier.",
+            "https://thoriummod.wiki.gg/wiki/Ruby_Ring"
           ]
         ],
         "ranger": [
@@ -264,49 +299,57 @@
             "Fungicide",
             "Weapon",
             "Calamity",
-            "Calamity ranged weapon; pair with Musket Balls or Tungsten Bullets."
+            "Calamity ranged weapon; pair with Musket Balls or Tungsten Bullets.",
+            "https://calamitymod.wiki.gg/wiki/Fungicide"
           ],
           [
             "Spark Spreader",
             "Weapon",
             "Calamity",
-            "Calamity early ranged option."
+            "Calamity early ranged option.",
+            "https://calamitymod.wiki.gg/wiki/Spark_Spreader"
           ],
           [
             "Yew Wood Bow",
             "Weapon",
             "Thorium",
-            "Thorium mid-pre-Hardmode ranged weapon."
+            "Thorium mid-pre-Hardmode ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Yew_Wood_Bow"
           ],
           [
             "Yew Wood Flintlock",
             "Weapon",
             "Thorium",
-            "Thorium mid-pre-Hardmode ranged weapon."
+            "Thorium mid-pre-Hardmode ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Yew_Wood_Flintlock"
           ],
           [
             "Goblin Warpipe",
             "Weapon",
             "Thorium",
-            "Thorium mid-pre-Hardmode ranged weapon."
+            "Thorium mid-pre-Hardmode ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Goblin_Warpipe"
           ],
           [
             "Yew Wood armor",
             "Armor",
             "Thorium",
-            "Thorium ranged armor option for this tier."
+            "Thorium ranged armor option for this tier.",
+            "https://thoriummod.wiki.gg/wiki/Yew_Wood_armor"
           ],
           [
             "Thumb Ring",
             "Accessory",
             "Thorium",
-            "Thorium ranged accessory."
+            "Thorium ranged accessory.",
+            "https://thoriummod.wiki.gg/wiki/Thumb_Ring"
           ],
           [
             "Emerald Ring",
             "Accessory",
             "Thorium",
-            "Thorium accessory option."
+            "Thorium accessory option.",
+            "https://thoriummod.wiki.gg/wiki/Emerald_Ring"
           ]
         ]
       }
@@ -322,49 +365,57 @@
             "Blood Bath",
             "Weapon",
             "Calamity",
-            "Calamity magic option."
+            "Calamity magic option.",
+            "https://calamitymod.wiki.gg/wiki/Blood_Bath"
           ],
           [
             "Shaderain Staff",
             "Weapon",
             "Calamity",
-            "Calamity magic option."
+            "Calamity magic option.",
+            "https://calamitymod.wiki.gg/wiki/Shaderain_Staff"
           ],
           [
             "Space Gun",
             "Weapon",
             "Vanilla",
-            "Use with Meteor armor for the no-mana-cost combination."
+            "Use with Meteor armor for the no-mana-cost combination.",
+            "https://terraria.wiki.gg/wiki/Space_Gun"
           ],
           [
             "Tradewinds",
             "Weapon",
             "Calamity",
-            "Calamity magic option."
+            "Calamity magic option.",
+            "https://calamitymod.wiki.gg/wiki/Tradewinds"
           ],
           [
             "Jelly Pond Wand",
             "Weapon",
             "Thorium",
-            "Thorium pre-Skeletron magic weapon."
+            "Thorium pre-Skeletron magic weapon.",
+            "https://thoriummod.wiki.gg/wiki/Jelly_Pond_Wand"
           ],
           [
             "Geyser Staff",
             "Weapon",
             "Thorium",
-            "Thorium pre-Skeletron magic weapon."
+            "Thorium pre-Skeletron magic weapon.",
+            "https://thoriummod.wiki.gg/wiki/Geyser_Staff"
           ],
           [
             "Aerospec armor",
             "Armor",
             "Calamity",
-            "Calamity class-specific armor option for this tier."
+            "Calamity class-specific armor option for this tier.",
+            "https://calamitymod.wiki.gg/wiki/Aerospec_armor"
           ],
           [
             "Batholith Bangle",
             "Accessory",
             "Calamity",
-            "Magic-focused accessory listed for this stage."
+            "Magic-focused accessory listed for this stage.",
+            "https://calamitymod.wiki.gg/wiki/Batholith_Bangle"
           ]
         ],
         "melee": [
@@ -372,55 +423,57 @@
             "Aorta",
             "Weapon",
             "Calamity",
-            "Calamity melee weapon listed for pre-Skeletron."
+            "Calamity melee weapon listed for pre-Skeletron.",
+            "https://calamitymod.wiki.gg/wiki/Aorta"
           ],
           [
             "Bladecrest Oathsword",
             "Weapon",
             "Calamity",
-            "Calamity melee weapon listed for pre-Skeletron."
+            "Calamity melee weapon listed for pre-Skeletron.",
+            "https://calamitymod.wiki.gg/wiki/Bladecrest_Oathsword"
           ],
           [
             "Goldplume Spear",
             "Weapon",
             "Calamity",
-            "Calamity melee weapon listed for pre-Skeletron."
+            "Calamity melee weapon listed for pre-Skeletron.",
+            "https://calamitymod.wiki.gg/wiki/Goldplume_Spear"
           ],
           [
             "Perfect Dark / Vein Burster",
             "Weapon",
             "Calamity",
-            "Choose the option available for your world evil."
+            "Choose the option available for your world evil.",
+            "https://calamitymod.wiki.gg/wiki/Special:Search?search=Perfect%20Dark%20/%20Vein%20Burster"
           ],
           [
             "Wind Blade",
             "Weapon",
             "Calamity",
-            "Calamity melee weapon listed for pre-Skeletron."
+            "Calamity melee weapon listed for pre-Skeletron.",
+            "https://calamitymod.wiki.gg/wiki/Wind_Blade"
           ],
           [
             "Blooming Blade",
             "Weapon",
             "Thorium",
-            "Thorium pre-Skeletron melee weapon."
+            "Thorium pre-Skeletron melee weapon.",
+            "https://thoriummod.wiki.gg/wiki/Blooming_Blade"
           ],
           [
             "Pearl Pike",
             "Weapon",
             "Thorium",
-            "Thorium pre-Skeletron melee weapon."
+            "Thorium pre-Skeletron melee weapon.",
+            "https://thoriummod.wiki.gg/wiki/Pearl_Pike"
           ],
           [
             "Sparking Jelly Ball",
             "Weapon",
             "Thorium",
-            "Thorium pre-Skeletron melee weapon."
-          ],
-          [
-            "Tide Hunter armor",
-            "Armor",
-            "Thorium",
-            "Thorium armor set; its set bonus is ranged-focused, so it is not a melee priority."
+            "Thorium pre-Skeletron melee weapon.",
+            "https://thoriummod.wiki.gg/wiki/Sparking_Jelly_Ball"
           ]
         ],
         "ranger": [
@@ -428,61 +481,71 @@
             "Aquashard Shotgun",
             "Weapon",
             "Calamity",
-            "Pair with Musket Balls or Tungsten Bullets."
+            "Pair with Musket Balls or Tungsten Bullets.",
+            "https://calamitymod.wiki.gg/wiki/Aquashard_Shotgun"
           ],
           [
             "Galeforce",
             "Weapon",
             "Calamity",
-            "Calamity ranged weapon listed for pre-Skeletron."
+            "Calamity ranged weapon listed for pre-Skeletron.",
+            "https://calamitymod.wiki.gg/wiki/Galeforce"
           ],
           [
             "Firestorm Cannon",
             "Weapon",
             "Calamity",
-            "Calamity ranged weapon listed for pre-Skeletron."
+            "Calamity ranged weapon listed for pre-Skeletron.",
+            "https://calamitymod.wiki.gg/wiki/Firestorm_Cannon"
           ],
           [
             "Shadethrower",
             "Weapon",
             "Calamity",
-            "Calamity ranged weapon listed for pre-Skeletron."
+            "Calamity ranged weapon listed for pre-Skeletron.",
+            "https://calamitymod.wiki.gg/wiki/Shadethrower"
           ],
           [
             "P-TSL: Short Circuit",
             "Weapon",
             "Calamity",
-            "Calamity ranged weapon listed for pre-Skeletron."
+            "Calamity ranged weapon listed for pre-Skeletron.",
+            "https://calamitymod.wiki.gg/wiki/P-TSL%3A_Short_Circuit"
           ],
           [
             "Blooming Bow",
             "Weapon",
             "Thorium",
-            "Thorium pre-Skeletron ranged weapon."
+            "Thorium pre-Skeletron ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Blooming_Bow"
           ],
           [
             "Bramble Shot",
             "Weapon",
             "Thorium",
-            "Thorium pre-Skeletron ranged weapon."
+            "Thorium pre-Skeletron ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Bramble_Shot"
           ],
           [
             "Buccaneer's Blunderbuss",
             "Weapon",
             "Thorium",
-            "Thorium pre-Skeletron ranged weapon."
+            "Thorium pre-Skeletron ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Buccaneer's_Blunderbuss"
           ],
           [
             "Shark Storm",
             "Weapon",
             "Thorium",
-            "Thorium pre-Skeletron ranged weapon."
+            "Thorium pre-Skeletron ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Shark_Storm"
           ],
           [
             "Tide Hunter armor",
             "Armor",
             "Thorium",
-            "Thorium ranged armor: ranged crits release a slowing splash."
+            "Thorium ranged armor option in the pre-Skeletron tier.",
+            "https://thoriummod.wiki.gg/wiki/Tide_Hunter_armor"
           ]
         ]
       }
@@ -498,87 +561,94 @@
             "Abyssal Tome",
             "Weapon",
             "Calamity",
-            "Calamity magic weapon."
+            "Calamity magic weapon.",
+            "https://calamitymod.wiki.gg/wiki/Abyssal_Tome"
           ],
           [
             "Eldritch Tome",
             "Weapon",
             "Calamity",
-            "Calamity magic weapon."
+            "Calamity magic weapon.",
+            "https://calamitymod.wiki.gg/wiki/Eldritch_Tome"
           ],
           [
             "Night's Ray",
             "Weapon",
             "Calamity",
-            "Calamity magic weapon."
+            "Calamity magic weapon.",
+            "https://calamitymod.wiki.gg/wiki/Night's_Ray"
           ],
           [
             "Demon Scythe",
             "Weapon",
             "Vanilla",
-            "A strong vanilla option if you prefer it."
-          ],
-          [
-            "Darksteel Broadsword",
-            "Weapon",
-            "Thorium",
-            "Thorium item, but melee class; not a Mage recommendation."
+            "A strong vanilla option if you prefer it.",
+            "https://terraria.wiki.gg/wiki/Demon_Scythe"
           ]
         ],
         "melee": [
           [
             "Dark Lance",
             "Weapon",
-            "Calamity",
-            "Calamity melee option; listed with a caution because it is harder to use."
+            "Vanilla",
+            "Calamity melee option; listed with a caution because it is harder to use.",
+            "https://terraria.wiki.gg/wiki/Dark_Lance"
           ],
           [
             "Fractured Ark",
             "Weapon",
             "Calamity",
-            "Calamity melee weapon; does not benefit from melee speed bonuses."
+            "Calamity melee weapon; does not benefit from melee speed bonuses.",
+            "https://calamitymod.wiki.gg/wiki/Fractured_Ark"
           ],
           [
             "Goldplume Spear",
             "Weapon",
             "Calamity",
-            "Calamity melee option."
+            "Calamity melee option.",
+            "https://calamitymod.wiki.gg/wiki/Goldplume_Spear"
           ],
           [
             "Wind Blade",
             "Weapon",
             "Calamity",
-            "Calamity melee option."
+            "Calamity melee option.",
+            "https://calamitymod.wiki.gg/wiki/Wind_Blade"
           ],
           [
             "Darksteel Broadsword",
             "Weapon",
             "Thorium",
-            "Thorium pre-Wall melee weapon."
+            "Thorium pre-Wall melee weapon.",
+            "https://thoriummod.wiki.gg/wiki/Darksteel_Broadsword"
           ],
           [
             "Champion's Swift Blade",
             "Weapon",
             "Thorium",
-            "Thorium pre-Wall melee weapon."
+            "Thorium pre-Wall melee weapon.",
+            "https://thoriummod.wiki.gg/wiki/Champion's_Swift_Blade"
           ],
           [
             "Energy Storm Partisan",
             "Weapon",
             "Thorium",
-            "Thorium pre-Wall melee weapon."
+            "Thorium pre-Wall melee weapon.",
+            "https://thoriummod.wiki.gg/wiki/Energy_Storm_Partisan"
           ],
           [
             "Granite Reflector",
             "Weapon",
             "Thorium",
-            "Thorium pre-Wall melee weapon."
+            "Thorium pre-Wall melee weapon.",
+            "https://thoriummod.wiki.gg/wiki/Granite_Reflector"
           ],
           [
             "Star Trail",
             "Weapon",
             "Thorium",
-            "Thorium pre-Wall melee weapon."
+            "Thorium pre-Wall melee weapon.",
+            "https://thoriummod.wiki.gg/wiki/Star_Trail"
           ]
         ],
         "ranger": [
@@ -586,67 +656,78 @@
             "Lunarian Bow",
             "Weapon",
             "Calamity",
-            "Calamity ranged weapon listed for pre-Wall progression."
+            "Calamity ranged weapon listed for pre-Wall progression.",
+            "https://calamitymod.wiki.gg/wiki/Lunarian_Bow"
           ],
           [
             "Shadethrower",
             "Weapon",
             "Calamity",
-            "Calamity ranged weapon."
+            "Calamity ranged weapon.",
+            "https://calamitymod.wiki.gg/wiki/Shadethrower"
           ],
           [
             "Archerfish",
             "Weapon",
             "Calamity",
-            "Use with Musket Balls or Tungsten Bullets."
+            "Use with Musket Balls or Tungsten Bullets.",
+            "https://calamitymod.wiki.gg/wiki/Archerfish"
           ],
           [
             "Statigel armor",
             "Armor",
             "Calamity",
-            "Calamity armor option for this stage."
+            "Calamity armor option for this stage.",
+            "https://calamitymod.wiki.gg/wiki/Statigel_armor"
           ],
           [
             "Necro armor",
             "Armor",
             "Vanilla",
-            "Vanilla ranged armor option; Calamity changes its set bonus."
+            "Vanilla ranged armor option; Calamity changes its set bonus.",
+            "https://terraria.wiki.gg/wiki/Necro_armor"
           ],
           [
             "Eternal Night",
             "Weapon",
             "Thorium",
-            "Thorium pre-Wall ranged weapon."
+            "Thorium pre-Wall ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Eternal_Night"
           ],
           [
             "Champion's Trifecta-Shot",
             "Weapon",
             "Thorium",
-            "Thorium pre-Wall ranged weapon."
+            "Thorium pre-Wall ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Champion's_Trifecta-Shot"
           ],
           [
             "Darksteel Crossbow",
             "Weapon",
             "Thorium",
-            "Thorium pre-Wall ranged weapon."
+            "Thorium pre-Wall ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Darksteel_Crossbow"
           ],
           [
             "Granite Crossbow",
             "Weapon",
             "Thorium",
-            "Thorium pre-Wall ranged weapon."
+            "Thorium pre-Wall ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Granite_Crossbow"
           ],
           [
             "Energy Storm Bolter",
             "Weapon",
             "Thorium",
-            "Thorium pre-Wall ranged weapon."
+            "Thorium pre-Wall ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Energy_Storm_Bolter"
           ],
           [
             "Phase Dart",
             "Ammo",
             "Thorium",
-            "Thorium ammunition option for this stage."
+            "Thorium ammunition option for this stage.",
+            "https://thoriummod.wiki.gg/wiki/Phase_Dart"
           ]
         ]
       }
@@ -662,123 +743,136 @@
             "Death Valley Duster",
             "Weapon",
             "Calamity",
-            "Calamity magic weapon listed for pre-mechanical progression."
+            "Calamity magic weapon listed for pre-mechanical progression.",
+            "https://calamitymod.wiki.gg/wiki/Death_Valley_Duster"
           ],
           [
             "Meteor Staff",
             "Weapon",
-            "Calamity",
-            "Calamity magic weapon listed for pre-mechanical progression."
+            "Vanilla",
+            "Calamity magic weapon listed for pre-mechanical progression.",
+            "https://terraria.wiki.gg/wiki/Meteor_Staff"
           ],
           [
             "Poseidon",
             "Weapon",
             "Calamity",
-            "Calamity magic weapon listed for pre-mechanical progression."
+            "Calamity magic weapon listed for pre-mechanical progression.",
+            "https://calamitymod.wiki.gg/wiki/Poseidon"
           ],
           [
             "Shadowflame Hex Doll",
             "Weapon",
-            "Calamity",
-            "Calamity magic weapon listed for pre-mechanical progression."
+            "Vanilla",
+            "Calamity magic weapon listed for pre-mechanical progression.",
+            "https://terraria.wiki.gg/wiki/Shadowflame_Hex_Doll"
           ],
           [
             "Brimrose Staff",
             "Weapon",
             "Calamity",
-            "Calamity magic weapon; listed for early Hardmode."
+            "Calamity magic weapon; listed for early Hardmode.",
+            "https://calamitymod.wiki.gg/wiki/Brimrose_Staff"
           ],
           [
             "Mana Polarizer",
             "Accessory",
             "Calamity",
-            "Magic-focused accessory."
-          ],
-          [
-            "Lodestone armor",
-            "Armor",
-            "Thorium",
-            "Thorium armor is a melee-oriented set; not a Mage pick."
+            "Magic-focused accessory.",
+            "https://calamitymod.wiki.gg/wiki/Mana_Polarizer"
           ],
           [
             "Shadowflame Staff",
             "Weapon",
             "Thorium",
-            "Thorium magic option retained from earlier tiers."
+            "Thorium magic option retained from earlier tiers.",
+            "https://thoriummod.wiki.gg/wiki/Shadowflame_Staff"
           ]
         ],
         "melee": [
           [
             "Bananarang",
             "Weapon",
-            "Calamity",
-            "Calamity weapon listed for pre-mechanical progression."
+            "Vanilla",
+            "Calamity weapon listed for pre-mechanical progression.",
+            "https://terraria.wiki.gg/wiki/Bananarang"
           ],
           [
             "Chain Guillotines",
             "Weapon",
-            "Calamity",
-            "Calamity melee weapon."
+            "Vanilla",
+            "Calamity melee weapon.",
+            "https://terraria.wiki.gg/wiki/Chain_Guillotines"
           ],
           [
             "Clam Crusher",
             "Weapon",
             "Calamity",
-            "Calamity melee weapon; better against single targets."
+            "Calamity melee weapon; better against single targets.",
+            "https://calamitymod.wiki.gg/wiki/Clam_Crusher"
           ],
           [
             "Comet Quasher",
             "Weapon",
             "Calamity",
-            "Calamity melee weapon; good against multi-hit/worm targets."
+            "Calamity melee weapon; good against multi-hit/worm targets.",
+            "https://calamitymod.wiki.gg/wiki/Comet_Quasher"
           ],
           [
             "Shadowflame Knife",
             "Weapon",
-            "Calamity",
-            "Calamity melee weapon."
+            "Vanilla",
+            "Calamity melee weapon.",
+            "https://terraria.wiki.gg/wiki/Shadowflame_Knife"
           ],
           [
             "Storm Saber",
             "Weapon",
             "Calamity",
-            "Calamity melee weapon."
+            "Calamity melee weapon.",
+            "https://calamitymod.wiki.gg/wiki/Storm_Saber"
           ],
           [
             "Glacier",
             "Weapon",
             "Thorium",
-            "Thorium pre-mechanical melee weapon."
+            "Thorium pre-mechanical melee weapon.",
+            "https://thoriummod.wiki.gg/wiki/Glacier"
           ],
           [
             "Executioner",
             "Weapon",
             "Thorium",
-            "Thorium pre-mechanical melee weapon."
+            "Thorium pre-mechanical melee weapon.",
+            "https://thoriummod.wiki.gg/wiki/Executioner"
           ],
           [
             "Back Stabber",
             "Weapon",
             "Thorium",
-            "Thorium pre-mechanical melee weapon."
+            "Thorium pre-mechanical melee weapon.",
+            "https://thoriummod.wiki.gg/wiki/Back_Stabber"
           ],
           [
             "Lodestone Claymore",
             "Weapon",
             "Thorium",
-            "Thorium pre-mechanical melee weapon."
+            "Thorium pre-mechanical melee weapon.",
+            "https://thoriummod.wiki.gg/wiki/Lodestone_Claymore"
           ],
           [
             "Lodestone armor",
             "Armor",
             "Thorium",
-            "Thorium melee armor set for this stage."
+            "Thorium melee armor set for this stage.",
+            "https://thoriummod.wiki.gg/wiki/Lodestone_armor"
           ],
           [
             "Power Glove",
             "Accessory",
-            "Calamity",
-            "Useful melee accessory option."
+            "Vanilla",
+            "Useful melee accessory option.",
+            "https://terraria.wiki.gg/wiki/Power_Glove"
           ]
         ],
         "ranger": [
@@ -786,73 +880,85 @@
             "Daedalus Stormbow",
             "Weapon",
             "Vanilla",
-            "A vanilla option retained as a strong alternative."
+            "A vanilla option retained as a strong alternative.",
+            "https://terraria.wiki.gg/wiki/Daedalus_Stormbow"
           ],
           [
             "Dart Pistol / Dart Rifle",
             "Weapon",
-            "Calamity",
-            "Calamity class setup ranged options."
+            "Vanilla",
+            "Calamity class setup ranged options.",
+            "https://terraria.wiki.gg/wiki/Special:Search?search=Dart%20Pistol%20/%20Dart%20Rifle"
           ],
           [
             "Needler",
             "Weapon",
             "Calamity",
-            "Calamity ranged weapon; use Endless Musket Pouch."
+            "Calamity ranged weapon; use Endless Musket Pouch.",
+            "https://calamitymod.wiki.gg/wiki/Needler"
           ],
           [
             "Polaris Parrotfish",
             "Weapon",
             "Calamity",
-            "Calamity ranged weapon; requires careful use."
+            "Calamity ranged weapon; requires careful use.",
+            "https://calamitymod.wiki.gg/wiki/Polaris_Parrotfish"
           ],
           [
             "Uzi",
             "Weapon",
             "Vanilla",
-            "Vanilla ranged option."
+            "Vanilla ranged option.",
+            "https://terraria.wiki.gg/wiki/Uzi"
           ],
           [
             "Glacial Sting",
             "Weapon",
             "Thorium",
-            "Thorium pre-mechanical ranged weapon."
+            "Thorium pre-mechanical ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Glacial_Sting"
           ],
           [
             "Lodestone Bow",
             "Weapon",
             "Thorium",
-            "Thorium pre-mechanical ranged weapon."
+            "Thorium pre-mechanical ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Lodestone_Bow"
           ],
           [
             "Valadium Bow",
             "Weapon",
             "Thorium",
-            "Thorium pre-mechanical ranged weapon."
+            "Thorium pre-mechanical ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Valadium_Bow"
           ],
           [
             "Tommy Gun",
             "Weapon",
             "Thorium",
-            "Thorium pre-mechanical ranged weapon."
+            "Thorium pre-mechanical ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Tommy_Gun"
           ],
           [
             "Obliterator",
             "Weapon",
             "Thorium",
-            "Thorium pre-mechanical ranged weapon."
+            "Thorium pre-mechanical ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Obliterator"
           ],
           [
             "Armor Bane",
             "Weapon",
             "Thorium",
-            "Thorium pre-mechanical ranged weapon."
+            "Thorium pre-mechanical ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Armor_Bane"
           ],
           [
             "Bullet Storm",
             "Weapon",
             "Thorium",
-            "Thorium pre-mechanical ranged weapon."
+            "Thorium pre-mechanical ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Bullet_Storm"
           ]
         ]
       }
@@ -868,49 +974,57 @@
             "Brimrose Staff",
             "Weapon",
             "Calamity",
-            "Calamity magic weapon."
+            "Calamity magic weapon.",
+            "https://calamitymod.wiki.gg/wiki/Brimrose_Staff"
           ],
           [
             "R-GSS: Vulcan",
             "Weapon",
             "Calamity",
-            "Calamity magic weapon."
+            "Calamity magic weapon.",
+            "https://calamitymod.wiki.gg/wiki/R-GSS%3A_Vulcan"
           ],
           [
             "Snowstorm Staff",
             "Weapon",
             "Calamity",
-            "Calamity magic weapon; useful against multi-hit targets."
+            "Calamity magic weapon; useful against multi-hit targets.",
+            "https://calamitymod.wiki.gg/wiki/Snowstorm_Staff"
           ],
           [
             "Unholy Trident",
             "Weapon",
-            "Calamity",
-            "Calamity magic weapon."
+            "Vanilla",
+            "Calamity magic weapon.",
+            "https://terraria.wiki.gg/wiki/Unholy_Trident"
           ],
           [
             "Frigidflash Bolt",
             "Weapon",
             "Calamity",
-            "Calamity magic weapon for later mechanical progression."
+            "Calamity magic weapon for later mechanical progression.",
+            "https://calamitymod.wiki.gg/wiki/Frigidflash_Bolt"
           ],
           [
             "Ion Blaster",
             "Weapon",
             "Calamity",
-            "Calamity magic weapon for later mechanical progression."
+            "Calamity magic weapon for later mechanical progression.",
+            "https://calamitymod.wiki.gg/wiki/Ion_Blaster"
           ],
           [
             "Apprentice armor",
             "Armor",
-            "Calamity",
-            "Magic-focused armor option listed in early Hardmode."
+            "Vanilla",
+            "Magic-focused armor option listed in early Hardmode.",
+            "https://terraria.wiki.gg/wiki/Apprentice_armor"
           ],
           [
             "Mana Polarizer",
             "Accessory",
             "Calamity",
-            "Magic-focused accessory."
+            "Magic-focused accessory.",
+            "https://calamitymod.wiki.gg/wiki/Mana_Polarizer"
           ]
         ],
         "melee": [
@@ -918,49 +1032,57 @@
             "Darklight Greatsword",
             "Weapon",
             "Calamity",
-            "Calamity melee weapon listed after mechanical progression advances."
+            "Calamity melee weapon listed after mechanical progression advances.",
+            "https://calamitymod.wiki.gg/wiki/Darklight_Greatsword"
           ],
           [
             "Inferna Cutter",
             "Weapon",
             "Calamity",
-            "Calamity melee weapon; effective against multi-hit targets."
+            "Calamity melee weapon; effective against multi-hit targets.",
+            "https://calamitymod.wiki.gg/wiki/Inferna_Cutter"
           ],
           [
             "Majestic Guard",
             "Weapon",
             "Calamity",
-            "Calamity melee weapon; listed with Power Glove synergy."
+            "Calamity melee weapon; listed with Power Glove synergy.",
+            "https://calamitymod.wiki.gg/wiki/Majestic_Guard"
           ],
           [
             "Starnight Lance",
             "Weapon",
             "Calamity",
-            "Calamity melee weapon."
+            "Calamity melee weapon.",
+            "https://calamitymod.wiki.gg/wiki/Starnight_Lance"
           ],
           [
             "Chain Guillotines",
             "Weapon",
-            "Calamity",
-            "Remain a valid option from earlier Hardmode."
+            "Vanilla",
+            "Remain a valid option from earlier Hardmode.",
+            "https://terraria.wiki.gg/wiki/Chain_Guillotines"
           ],
           [
             "The Sea Mine",
             "Weapon",
             "Thorium",
-            "Thorium pre-mechanical melee option."
+            "Thorium pre-mechanical melee option.",
+            "https://thoriummod.wiki.gg/wiki/The_Sea_Mine"
           ],
           [
             "Lodestone Breaker",
             "Weapon",
             "Thorium",
-            "Thorium pre-mechanical melee option."
+            "Thorium pre-mechanical melee option.",
+            "https://thoriummod.wiki.gg/wiki/Lodestone_Breaker"
           ],
           [
             "The Juggernaut",
             "Weapon",
             "Thorium",
-            "Thorium pre-mechanical melee option."
+            "Thorium pre-mechanical melee option.",
+            "https://thoriummod.wiki.gg/wiki/The_Juggernaut"
           ]
         ],
         "ranger": [
@@ -968,61 +1090,71 @@
             "Megashark",
             "Weapon",
             "Vanilla",
-            "Vanilla ranged option also listed in Calamity progression."
+            "Vanilla ranged option also listed in Calamity progression.",
+            "https://terraria.wiki.gg/wiki/Megashark"
           ],
           [
             "Buzzkill",
             "Weapon",
             "Calamity",
-            "Calamity ranged weapon; requires careful use."
+            "Calamity ranged weapon; requires careful use.",
+            "https://calamitymod.wiki.gg/wiki/Buzzkill"
           ],
           [
             "Flak Toxicannon",
             "Weapon",
             "Calamity",
-            "Calamity ranged weapon."
+            "Calamity ranged weapon.",
+            "https://calamitymod.wiki.gg/wiki/Flak_Toxicannon"
           ],
           [
             "Hellborn",
             "Weapon",
             "Calamity",
-            "Calamity ranged weapon; listed with a usage caution."
+            "Calamity ranged weapon; listed with a usage caution.",
+            "https://calamitymod.wiki.gg/wiki/Hellborn"
           ],
           [
             "Phantom Phoenix",
             "Weapon",
-            "Calamity",
-            "Calamity ranged weapon."
+            "Vanilla",
+            "Calamity ranged weapon.",
+            "https://terraria.wiki.gg/wiki/Phantom_Phoenix"
           ],
           [
             "Glacial Sting",
             "Weapon",
             "Thorium",
-            "Thorium ranged option from early Hardmode."
+            "Thorium ranged option from early Hardmode.",
+            "https://thoriummod.wiki.gg/wiki/Glacial_Sting"
           ],
           [
             "Lodestone Bow",
             "Weapon",
             "Thorium",
-            "Thorium ranged option."
+            "Thorium ranged option.",
+            "https://thoriummod.wiki.gg/wiki/Lodestone_Bow"
           ],
           [
             "Valadium Bow",
             "Weapon",
             "Thorium",
-            "Thorium ranged option."
+            "Thorium ranged option.",
+            "https://thoriummod.wiki.gg/wiki/Valadium_Bow"
           ],
           [
             "Tommy Gun",
             "Weapon",
             "Thorium",
-            "Thorium ranged option."
+            "Thorium ranged option.",
+            "https://thoriummod.wiki.gg/wiki/Tommy_Gun"
           ],
           [
             "Obliterator",
             "Weapon",
             "Thorium",
-            "Thorium ranged option."
+            "Thorium ranged option.",
+            "https://thoriummod.wiki.gg/wiki/Obliterator"
           ]
         ]
       }
@@ -1038,43 +1170,50 @@
             "Gleaming Magnolia",
             "Weapon",
             "Calamity",
-            "Calamity magic weapon listed for pre-Plantera."
+            "Calamity magic weapon listed for pre-Plantera.",
+            "https://calamitymod.wiki.gg/wiki/Gleaming_Magnolia"
           ],
           [
             "Shadecrystal Barrage",
             "Weapon",
             "Calamity",
-            "Calamity magic weapon listed for pre-Plantera."
+            "Calamity magic weapon listed for pre-Plantera.",
+            "https://calamitymod.wiki.gg/wiki/Shadecrystal_Barrage"
           ],
           [
             "SHPC",
             "Weapon",
             "Calamity",
-            "Use with Souls of Sight as recommended by the class guide."
+            "Use with Souls of Sight as recommended by the class guide.",
+            "https://calamitymod.wiki.gg/wiki/SHPC"
           ],
           [
             "Venom Staff",
             "Weapon",
             "Calamity",
-            "Calamity magic weapon."
+            "Calamity magic weapon.",
+            "https://calamitymod.wiki.gg/wiki/Venom_Staff"
           ],
           [
             "Chlorophyte armor",
             "Armor",
-            "Calamity",
-            "Magic armor option for this stage."
+            "Vanilla",
+            "Magic armor option for this stage.",
+            "https://terraria.wiki.gg/wiki/Chlorophyte_armor"
           ],
           [
             "Brimflame armor",
             "Armor",
             "Calamity",
-            "Calamity magic armor option."
+            "Calamity magic armor option.",
+            "https://calamitymod.wiki.gg/wiki/Brimflame_armor"
           ],
           [
             "Celestial Emblem",
             "Accessory",
-            "Calamity",
-            "Magic damage accessory option."
+            "Vanilla",
+            "Magic damage accessory option.",
+            "https://terraria.wiki.gg/wiki/Celestial_Emblem"
           ]
         ],
         "melee": [
@@ -1082,49 +1221,57 @@
             "Biome Blade",
             "Weapon",
             "Calamity",
-            "Calamity melee weapon; multiple attunements are viable."
+            "Calamity melee weapon; multiple attunements are viable.",
+            "https://calamitymod.wiki.gg/wiki/Biome_Blade"
           ],
           [
             "Chlorophyte Partisan",
             "Weapon",
             "Calamity",
-            "Calamity melee weapon."
+            "Calamity melee weapon.",
+            "https://calamitymod.wiki.gg/wiki/Chlorophyte_Partisan"
           ],
           [
             "Darklight Greatsword",
             "Weapon",
             "Calamity",
-            "Calamity melee weapon."
+            "Calamity melee weapon.",
+            "https://calamitymod.wiki.gg/wiki/Darklight_Greatsword"
           ],
           [
             "Pwnagehammer",
             "Weapon",
             "Calamity",
-            "Calamity melee weapon."
+            "Calamity melee weapon.",
+            "https://calamitymod.wiki.gg/wiki/Pwnagehammer"
           ],
           [
             "True Excalibur",
             "Weapon",
-            "Calamity",
-            "Calamity class setup option; requires careful use."
+            "Vanilla",
+            "Calamity class setup option; requires careful use.",
+            "https://terraria.wiki.gg/wiki/True_Excalibur"
           ],
           [
             "Chlorophyte armor",
             "Armor",
-            "Calamity",
-            "Calamity class setup option."
+            "Vanilla",
+            "Calamity class setup option.",
+            "https://terraria.wiki.gg/wiki/Chlorophyte_armor"
           ],
           [
             "Turtle armor",
             "Armor",
             "Vanilla",
-            "Vanilla melee/defense option."
+            "Vanilla melee/defense option.",
+            "https://terraria.wiki.gg/wiki/Turtle_armor"
           ],
           [
             "Mechanical Glove",
             "Accessory",
-            "Calamity",
-            "Melee accessory option."
+            "Vanilla",
+            "Melee accessory option.",
+            "https://terraria.wiki.gg/wiki/Mechanical_Glove"
           ]
         ],
         "ranger": [
@@ -1132,49 +1279,57 @@
             "Animosity",
             "Weapon",
             "Calamity",
-            "Calamity ranged weapon."
+            "Calamity ranged weapon.",
+            "https://calamitymod.wiki.gg/wiki/Animosity"
           ],
           [
             "Chlorophyte Shotbow",
             "Weapon",
             "Vanilla",
-            "Vanilla option included in the Calamity class guide."
+            "Vanilla option included in the Calamity class guide.",
+            "https://terraria.wiki.gg/wiki/Chlorophyte_Shotbow"
           ],
           [
             "Hellborn",
             "Weapon",
             "Calamity",
-            "Calamity ranged weapon; requires careful use."
+            "Calamity ranged weapon; requires careful use.",
+            "https://calamitymod.wiki.gg/wiki/Hellborn"
           ],
           [
             "Pulse Bow",
             "Weapon",
             "Calamity",
-            "Calamity ranged weapon; can be difficult to obtain."
+            "Calamity ranged weapon; can be difficult to obtain.",
+            "https://calamitymod.wiki.gg/wiki/Pulse_Bow"
           ],
           [
             "Chlorophyte armor",
             "Armor",
-            "Calamity",
-            "Calamity class setup option."
+            "Vanilla",
+            "Calamity class setup option.",
+            "https://terraria.wiki.gg/wiki/Chlorophyte_armor"
           ],
           [
             "Hallowed armor",
             "Armor",
             "Vanilla",
-            "Vanilla alternative."
+            "Vanilla alternative.",
+            "https://terraria.wiki.gg/wiki/Hallowed_armor"
           ],
           [
             "Magic Quiver",
             "Accessory",
             "Vanilla",
-            "Useful for bow-focused builds."
+            "Useful for bow-focused builds.",
+            "https://terraria.wiki.gg/wiki/Magic_Quiver"
           ],
           [
             "Ranger Emblem",
             "Accessory",
             "Vanilla",
-            "Ranged damage accessory."
+            "Ranged damage accessory.",
+            "https://terraria.wiki.gg/wiki/Ranger_Emblem"
           ]
         ]
       }
@@ -1190,49 +1345,57 @@
             "Alula Australis",
             "Weapon",
             "Calamity",
-            "Calamity magic weapon listed for pre-Golem."
+            "Calamity magic weapon listed for pre-Golem.",
+            "https://calamitymod.wiki.gg/wiki/Alula_Australis"
           ],
           [
             "Primordial Earth",
             "Weapon",
             "Calamity",
-            "Calamity magic weapon listed for pre-Golem."
+            "Calamity magic weapon listed for pre-Golem.",
+            "https://calamitymod.wiki.gg/wiki/Primordial_Earth"
           ],
           [
             "Rainbow Gun",
             "Weapon",
-            "Calamity",
-            "Support weapon listed for this stage."
+            "Vanilla",
+            "Support weapon listed for this stage.",
+            "https://terraria.wiki.gg/wiki/Rainbow_Gun"
           ],
           [
             "SHPC",
             "Weapon",
             "Calamity",
-            "Calamity magic weapon; recommended with Souls of Sight."
+            "Calamity magic weapon; recommended with Souls of Sight.",
+            "https://calamitymod.wiki.gg/wiki/SHPC"
           ],
           [
             "Undine's Retribution",
             "Weapon",
             "Calamity",
-            "Calamity magic weapon."
+            "Calamity magic weapon.",
+            "https://calamitymod.wiki.gg/wiki/Undine's_Retribution"
           ],
           [
             "Wasp Gun",
             "Weapon",
-            "Calamity",
-            "Use with Mana Regeneration Potions rather than Mana Potions, as noted in the guide."
+            "Vanilla",
+            "Use with Mana Regeneration Potions rather than Mana Potions, as noted in the guide.",
+            "https://terraria.wiki.gg/wiki/Wasp_Gun"
           ],
           [
             "Spectre armor",
             "Armor",
             "Vanilla",
-            "Vanilla mage armor option."
+            "Vanilla mage armor option.",
+            "https://terraria.wiki.gg/wiki/Spectre_armor"
           ],
           [
             "Brimflame armor",
             "Armor",
             "Calamity",
-            "Calamity mage armor option."
+            "Calamity mage armor option.",
+            "https://calamitymod.wiki.gg/wiki/Brimflame_armor"
           ]
         ],
         "melee": [
@@ -1240,49 +1403,50 @@
             "Ark of the Ancients",
             "Weapon",
             "Calamity",
-            "Calamity melee weapon listed for pre-Golem."
+            "Calamity melee weapon listed for pre-Golem.",
+            "https://calamitymod.wiki.gg/wiki/Ark_of_the_Ancients"
           ],
           [
             "Blighted Cleaver",
             "Weapon",
             "Calamity",
-            "Calamity melee weapon listed for pre-Golem."
+            "Calamity melee weapon listed for pre-Golem.",
+            "https://calamitymod.wiki.gg/wiki/Blighted_Cleaver"
           ],
           [
             "Botanic Piercer",
             "Weapon",
             "Calamity",
-            "Calamity melee weapon listed for pre-Golem."
+            "Calamity melee weapon listed for pre-Golem.",
+            "https://calamitymod.wiki.gg/wiki/Botanic_Piercer"
           ],
           [
             "Hellkite",
             "Weapon",
             "Calamity",
-            "Calamity melee weapon listed for pre-Golem."
+            "Calamity melee weapon listed for pre-Golem.",
+            "https://calamitymod.wiki.gg/wiki/Hellkite"
           ],
           [
             "Vampire Knives",
             "Weapon",
             "Vanilla",
-            "Support/healing option; Crimson Key is needed."
+            "Support/healing option; Crimson Key is needed.",
+            "https://terraria.wiki.gg/wiki/Vampire_Knives"
           ],
           [
             "Chlorophyte armor",
             "Armor",
-            "Calamity",
-            "Calamity class setup option."
+            "Vanilla",
+            "Calamity class setup option.",
+            "https://terraria.wiki.gg/wiki/Chlorophyte_armor"
           ],
           [
             "Mechanical Glove",
             "Accessory",
-            "Calamity",
-            "Melee accessory option."
-          ],
-          [
-            "Terrarium Saber",
-            "Weapon",
-            "Thorium",
-            "Thorium pre-Lunar weapon; later-tier option."
+            "Vanilla",
+            "Melee accessory option.",
+            "https://terraria.wiki.gg/wiki/Mechanical_Glove"
           ]
         ],
         "ranger": [
@@ -1290,61 +1454,71 @@
             "Bladedge Railbow",
             "Weapon",
             "Calamity",
-            "Calamity ranged weapon listed for pre-Golem."
+            "Calamity ranged weapon listed for pre-Golem.",
+            "https://calamitymod.wiki.gg/wiki/Bladedge_Railbow"
           ],
           [
             "Blossom Flux",
             "Weapon",
             "Calamity",
-            "Calamity ranged weapon; difficult to obtain."
+            "Calamity ranged weapon; difficult to obtain.",
+            "https://calamitymod.wiki.gg/wiki/Blossom_Flux"
           ],
           [
             "Hydra",
             "Weapon",
             "Calamity",
-            "Calamity ranged weapon."
+            "Calamity ranged weapon.",
+            "https://calamitymod.wiki.gg/wiki/Hydra"
           ],
           [
             "Megalodon",
             "Weapon",
             "Calamity",
-            "Calamity ranged weapon."
+            "Calamity ranged weapon.",
+            "https://calamitymod.wiki.gg/wiki/Megalodon"
           ],
           [
             "Wildfire Bloom",
             "Weapon",
             "Calamity",
-            "Calamity ranged weapon."
+            "Calamity ranged weapon.",
+            "https://calamitymod.wiki.gg/wiki/Wildfire_Bloom"
           ],
           [
             "Shroomite armor",
             "Armor",
             "Vanilla",
-            "Vanilla ranged armor option."
+            "Vanilla ranged armor option.",
+            "https://terraria.wiki.gg/wiki/Shroomite_armor"
           ],
           [
             "Deadshot Brooch",
             "Accessory",
             "Calamity",
-            "Calamity ranged accessory option."
+            "Calamity ranged accessory option.",
+            "https://calamitymod.wiki.gg/wiki/Deadshot_Brooch"
           ],
           [
             "Illumite Shotbow",
             "Weapon",
             "Thorium",
-            "Thorium pre-Lunar ranged weapon."
+            "Thorium pre-Lunar ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Illumite_Shotbow"
           ],
           [
             "Shroomachine Gun",
             "Weapon",
             "Thorium",
-            "Thorium pre-Lunar ranged weapon."
+            "Thorium pre-Lunar ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Shroomachine_Gun"
           ],
           [
             "Illumite Blaster",
             "Weapon",
             "Thorium",
-            "Thorium pre-Lunar ranged weapon."
+            "Thorium pre-Lunar ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Illumite_Blaster"
           ]
         ]
       }
@@ -1360,43 +1534,43 @@
             "Alula Australis",
             "Weapon",
             "Calamity",
-            "Calamity magic weapon from the prior tier remains an option."
+            "Calamity magic weapon from the prior tier remains an option.",
+            "https://calamitymod.wiki.gg/wiki/Alula_Australis"
           ],
           [
             "Bat Scepter",
             "Weapon",
-            "Calamity",
-            "Calamity magic weapon listed post-Golem."
+            "Vanilla",
+            "Calamity magic weapon listed post-Golem.",
+            "https://terraria.wiki.gg/wiki/Bat_Scepter"
           ],
           [
             "Charged Blaster Cannon",
             "Weapon",
-            "Calamity",
-            "Calamity magic weapon listed post-Golem."
+            "Vanilla",
+            "Calamity magic weapon listed post-Golem.",
+            "https://terraria.wiki.gg/wiki/Charged_Blaster_Cannon"
           ],
           [
             "Razorpine",
             "Weapon",
-            "Calamity",
-            "Calamity magic weapon listed post-Golem."
+            "Vanilla",
+            "Calamity magic weapon listed post-Golem.",
+            "https://terraria.wiki.gg/wiki/Razorpine"
           ],
           [
             "Wingman",
             "Weapon",
             "Calamity",
-            "Calamity magic weapon listed post-Golem."
-          ],
-          [
-            "Dread armor",
-            "Armor",
-            "Thorium",
-            "Thorium pre-Lunar armor set."
+            "Calamity magic weapon listed post-Golem.",
+            "https://calamitymod.wiki.gg/wiki/Wingman"
           ],
           [
             "Ancient Flame",
             "Weapon",
             "Thorium",
-            "Thorium pre-Primordials magic weapon; late-tier option."
+            "Thorium pre-Primordials magic weapon; late-tier option.",
+            "https://thoriummod.wiki.gg/wiki/Ancient_Flame"
           ]
         ],
         "melee": [
@@ -1404,169 +1578,461 @@
             "Aegis Blade",
             "Weapon",
             "Calamity",
-            "Calamity melee weapon listed post-Golem."
+            "Calamity melee weapon listed post-Golem.",
+            "https://calamitymod.wiki.gg/wiki/Aegis_Blade"
           ],
           [
             "Christmas Tree Sword",
             "Weapon",
-            "Calamity",
-            "Calamity melee weapon listed post-Golem."
+            "Vanilla",
+            "Calamity melee weapon listed post-Golem.",
+            "https://terraria.wiki.gg/wiki/Christmas_Tree_Sword"
           ],
           [
             "Fallen Paladin's Hammer",
             "Weapon",
-            "Calamity",
-            "Calamity melee weapon listed post-Golem."
+            "Vanilla",
+            "Calamity melee weapon listed post-Golem.",
+            "https://terraria.wiki.gg/wiki/Fallen_Paladin's_Hammer"
           ],
           [
             "Lucrecia",
             "Weapon",
             "Calamity",
-            "Calamity melee weapon listed post-Golem."
+            "Calamity melee weapon listed post-Golem.",
+            "https://calamitymod.wiki.gg/wiki/Lucrecia"
           ],
           [
             "Omniblade",
             "Weapon",
             "Calamity",
-            "Calamity melee weapon; listed with a usage caution."
+            "Calamity melee weapon; listed with a usage caution.",
+            "https://calamitymod.wiki.gg/wiki/Omniblade"
           ],
           [
             "Beetle armor",
             "Armor",
             "Vanilla",
-            "Vanilla melee armor option."
+            "Vanilla melee armor option.",
+            "https://terraria.wiki.gg/wiki/Beetle_armor"
           ],
           [
             "Hydrothermic armor",
             "Armor",
             "Calamity",
-            "Calamity armor option."
+            "Calamity armor option.",
+            "https://calamitymod.wiki.gg/wiki/Hydrothermic_armor"
           ],
           [
             "The Black Blade",
             "Weapon",
             "Thorium",
-            "Thorium pre-Lunar melee weapon."
+            "Thorium pre-Lunar melee weapon.",
+            "https://thoriummod.wiki.gg/wiki/The_Black_Blade"
           ],
           [
             "Sol-Scorched Slab",
             "Weapon",
             "Thorium",
-            "Thorium pre-Lunar melee weapon."
+            "Thorium pre-Lunar melee weapon.",
+            "https://thoriummod.wiki.gg/wiki/Sol-Scorched_Slab"
           ],
           [
             "Illumite Spear",
             "Weapon",
-            "Thorium",
-            "Thorium pre-Lunar melee weapon."
+            "Calamity",
+            "Thorium pre-Lunar melee weapon.",
+            "https://calamitymod.wiki.gg/wiki/Illumite_Spear"
           ],
           [
             "Mantis Shrimp Punch",
             "Weapon",
             "Thorium",
-            "Thorium pre-Lunar melee weapon."
+            "Thorium pre-Lunar melee weapon.",
+            "https://thoriummod.wiki.gg/wiki/Mantis_Shrimp_Punch"
           ]
         ],
         "ranger": [
           [
             "Electrosphere Launcher",
             "Weapon",
-            "Calamity",
-            "Calamity ranged weapon listed post-Golem; use the matching Rocket III ammunition."
+            "Vanilla",
+            "Calamity ranged weapon listed post-Golem; use the matching Rocket III ammunition.",
+            "https://terraria.wiki.gg/wiki/Electrosphere_Launcher"
           ],
           [
             "Snowman Cannon",
             "Weapon",
             "Vanilla",
-            "Use with Cluster Rocket I as recommended in the Calamity guide."
+            "Use with Cluster Rocket I as recommended in the Calamity guide.",
+            "https://terraria.wiki.gg/wiki/Snowman_Cannon"
           ],
           [
             "The Black Bow",
             "Weapon",
             "Thorium",
-            "Thorium pre-Lunar ranged weapon."
+            "Thorium pre-Lunar ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/The_Black_Bow"
           ],
           [
             "Illumite Shotbow",
             "Weapon",
             "Thorium",
-            "Thorium pre-Lunar ranged weapon."
+            "Thorium pre-Lunar ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Illumite_Shotbow"
           ],
           [
             "Shroomachine Gun",
             "Weapon",
             "Thorium",
-            "Thorium pre-Lunar ranged weapon."
+            "Thorium pre-Lunar ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Shroomachine_Gun"
           ],
           [
             "Illumite Blaster",
             "Weapon",
             "Thorium",
-            "Thorium pre-Lunar ranged weapon."
+            "Thorium pre-Lunar ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Illumite_Blaster"
           ],
           [
             "Trench Spitter",
             "Weapon",
             "Thorium",
-            "Thorium pre-Lunar ranged weapon."
+            "Thorium pre-Lunar ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Trench_Spitter"
           ],
           [
             "Illumite Barrager",
             "Weapon",
             "Thorium",
-            "Thorium pre-Lunar ranged weapon."
+            "Thorium pre-Lunar ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Illumite_Barrager"
           ],
           [
             "Illumite armor",
             "Armor",
             "Thorium",
-            "Thorium ranged armor option."
+            "Thorium ranged armor option.",
+            "https://thoriummod.wiki.gg/wiki/Illumite_armor"
           ]
         ]
       }
     },
     {
-      "id": "post-moon-lord",
-      "name": "Post-Moon Lord — Calamity endgame",
-      "gate": "Moon Lord defeated; continue through Calamity's endgame",
-      "note": "This is where Calamity progression continues far beyond vanilla. Treat the boss order and gear as version-sensitive; verify the next exact upgrade with Recipe Browser and the current class-setup guide. Thorium's Primordials are its final major encounter.",
+      "id": "thorium-pre-lunar",
+      "name": "Thorium: Pre-Lunar",
+      "gate": "After Plantera and Golem; before the Lunar Events",
+      "note": "Thorium guide progression tier for gear available before the Lunar Events and Moon Lord.",
+      "gear": {
+        "mage": [
+          [
+            "Ancient Flame",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Lunar magic weapon.",
+            "https://thoriummod.wiki.gg/wiki/Ancient_Flame"
+          ]
+        ],
+        "melee": [
+          [
+            "The Black Blade",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Lunar melee weapon.",
+            "https://thoriummod.wiki.gg/wiki/The_Black_Blade"
+          ],
+          [
+            "Sol-Scorched Slab",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Lunar melee weapon.",
+            "https://thoriummod.wiki.gg/wiki/Sol-Scorched_Slab"
+          ],
+          [
+            "Illumite Spear",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Lunar melee weapon.",
+            "https://thoriummod.wiki.gg/wiki/Illumite_Spear"
+          ],
+          [
+            "Mantis Shrimp Punch",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Lunar melee weapon.",
+            "https://thoriummod.wiki.gg/wiki/Mantis_Shrimp_Punch"
+          ],
+          [
+            "Dread armor",
+            "Armor",
+            "Thorium",
+            "Thorium pre-Lunar melee armor option.",
+            "https://thoriummod.wiki.gg/wiki/Dread_armor"
+          ]
+        ],
+        "ranger": [
+          [
+            "The Black Bow",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Lunar ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/The_Black_Bow"
+          ],
+          [
+            "Illumite Shotbow",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Lunar ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Illumite_Shotbow"
+          ],
+          [
+            "Shroomachine Gun",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Lunar ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Shroomachine_Gun"
+          ],
+          [
+            "Illumite Blaster",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Lunar ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Illumite_Blaster"
+          ],
+          [
+            "Trench Spitter",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Lunar ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Trench_Spitter"
+          ],
+          [
+            "Illumite Barrager",
+            "Weapon",
+            "Thorium",
+            "Thorium pre-Lunar ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Illumite_Barrager"
+          ],
+          [
+            "Illumite armor",
+            "Armor",
+            "Thorium",
+            "Thorium pre-Lunar ranged armor option.",
+            "https://thoriummod.wiki.gg/wiki/Illumite_armor"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cal-pre-providence",
+      "name": "Calamity: Pre-Providence",
+      "gate": "After Moon Lord; before Providence",
+      "note": "Calamity continues beyond Moon Lord. Dragonfolly and the Profaned Guardians lead into Providence; use the new Luminite/Lunar-fragment crafting tier as a bridge.",
+      "gear": {
+        "mage": [
+          [
+            "Chronomancer’s Scythe",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Moon Lord magic option listed for pre-Providence.",
+            "https://calamitymod.wiki.gg/wiki/Chronomancer%E2%80%99s_Scythe"
+          ],
+          [
+            "Genesis",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Moon Lord magic option listed for pre-Providence.",
+            "https://calamitymod.wiki.gg/wiki/Genesis"
+          ],
+          [
+            "Nuclear Fury",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Moon Lord magic option listed for pre-Providence.",
+            "https://calamitymod.wiki.gg/wiki/Nuclear_Fury"
+          ],
+          [
+            "Nucleosynthesis",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Moon Lord magic option listed for pre-Providence.",
+            "https://calamitymod.wiki.gg/wiki/Nucleosynthesis"
+          ],
+          [
+            "Rouge Slash",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Moon Lord magic option listed for pre-Providence.",
+            "https://calamitymod.wiki.gg/wiki/Rouge_Slash"
+          ],
+          [
+            "Nebula armor",
+            "Armor",
+            "Vanilla",
+            "Vanilla lunar mage armor option.",
+            "https://terraria.wiki.gg/wiki/Nebula_armor"
+          ],
+          [
+            "Lunar Flare",
+            "Weapon",
+            "Vanilla",
+            "Vanilla Moon Lord drop; bridge gear for post-Moon Lord progression.",
+            "https://terraria.wiki.gg/wiki/Lunar_Flare"
+          ]
+        ],
+        "melee": [
+          [
+            "Ark of the Elements",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Moon Lord melee option listed for pre-Providence.",
+            "https://calamitymod.wiki.gg/wiki/Ark_of_the_Elements"
+          ],
+          [
+            "Greatsword of Judgement",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Moon Lord melee option listed for pre-Providence.",
+            "https://calamitymod.wiki.gg/wiki/Greatsword_of_Judgement"
+          ],
+          [
+            "Lightspeed",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Moon Lord melee option listed for pre-Providence.",
+            "https://calamitymod.wiki.gg/wiki/Lightspeed"
+          ],
+          [
+            "Stellar Contempt",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Moon Lord melee option listed for pre-Providence.",
+            "https://calamitymod.wiki.gg/wiki/Stellar_Contempt"
+          ],
+          [
+            "Solar Flare armor",
+            "Armor",
+            "Vanilla",
+            "Vanilla lunar melee armor option.",
+            "https://terraria.wiki.gg/wiki/Solar_Flare_armor"
+          ],
+          [
+            "Meowmere",
+            "Weapon",
+            "Vanilla",
+            "Vanilla Moon Lord drop; bridge gear for post-Moon Lord progression.",
+            "https://terraria.wiki.gg/wiki/Meowmere"
+          ]
+        ],
+        "ranger": [
+          [
+            "Barracuda Gun",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Moon Lord ranged option listed for pre-Providence.",
+            "https://calamitymod.wiki.gg/wiki/Barracuda_Gun"
+          ],
+          [
+            "Clockwork Bow",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Moon Lord ranged option listed for pre-Providence.",
+            "https://calamitymod.wiki.gg/wiki/Clockwork_Bow"
+          ],
+          [
+            "Planetary Annihilation",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Moon Lord ranged option listed for pre-Providence.",
+            "https://calamitymod.wiki.gg/wiki/Planetary_Annihilation"
+          ],
+          [
+            "Prideful Hunter’s Planar Ripper",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Moon Lord ranged option listed for pre-Providence.",
+            "https://calamitymod.wiki.gg/wiki/Prideful_Hunter%E2%80%99s_Planar_Ripper"
+          ],
+          [
+            "Superradiant Slaughterer",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Moon Lord ranged option listed for pre-Providence.",
+            "https://calamitymod.wiki.gg/wiki/Superradiant_Slaughterer"
+          ],
+          [
+            "Lunic Corps armor",
+            "Armor",
+            "Calamity",
+            "Calamity post-Moon Lord ranged armor option.",
+            "https://calamitymod.wiki.gg/wiki/Lunic_Corps_armor"
+          ],
+          [
+            "Vortex armor",
+            "Armor",
+            "Vanilla",
+            "Vanilla lunar ranger armor option.",
+            "https://terraria.wiki.gg/wiki/Vortex_armor"
+          ],
+          [
+            "Vortex Beater",
+            "Weapon",
+            "Vanilla",
+            "Vanilla Moon Lord drop; bridge gear for post-Moon Lord progression.",
+            "https://terraria.wiki.gg/wiki/Vortex_Beater"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "thorium-pre-primordials",
+      "name": "Thorium: Pre-Primordials",
+      "gate": "After Moon Lord, before the Primordials",
+      "note": "Thorium’s final progression tier before its final boss. These are Thorium class options; vanilla and Calamity alternatives are not exhaustively listed.",
       "gear": {
         "mage": [
           [
             "Terrarium Sage Staff",
             "Weapon",
             "Thorium",
-            "Thorium pre-Primordials magic weapon."
+            "Thorium pre-Primordials magic weapon.",
+            "https://thoriummod.wiki.gg/wiki/Terrarium_Sage_Staff"
           ],
           [
             "Ancient Flame",
             "Weapon",
             "Thorium",
-            "Thorium pre-Primordials magic weapon."
+            "Thorium pre-Primordials magic weapon.",
+            "https://thoriummod.wiki.gg/wiki/Ancient_Flame"
           ],
           [
             "Ancient Frost",
             "Weapon",
             "Thorium",
-            "Thorium pre-Primordials magic weapon."
+            "Thorium pre-Primordials magic weapon.",
+            "https://thoriummod.wiki.gg/wiki/Ancient_Frost"
           ],
           [
             "Ancient Spark",
             "Weapon",
             "Thorium",
-            "Thorium pre-Primordials magic weapon."
+            "Thorium pre-Primordials magic weapon.",
+            "https://thoriummod.wiki.gg/wiki/Ancient_Spark"
           ],
           [
             "Ancient Light",
             "Weapon",
             "Thorium",
-            "Thorium expert-mode pre-Primordials magic weapon."
+            "Thorium expert-mode pre-Primordials magic weapon.",
+            "https://thoriummod.wiki.gg/wiki/Ancient_Light"
           ],
           [
             "Pyromancer armor",
             "Armor",
             "Thorium",
-            "Thorium endgame magic armor; use the Pyromancer's Cowl."
+            "Thorium endgame magic armor; use the Pyromancer's Cowl.",
+            "https://thoriummod.wiki.gg/wiki/Pyromancer_armor"
           ]
         ],
         "melee": [
@@ -1574,37 +2040,22 @@
             "Terrarium Saber",
             "Weapon",
             "Thorium",
-            "Thorium pre-Primordials melee weapon."
+            "Thorium pre-Primordials melee weapon.",
+            "https://thoriummod.wiki.gg/wiki/Terrarium_Saber"
           ],
           [
             "Terrarium Spear",
             "Weapon",
             "Thorium",
-            "Thorium pre-Primordials melee weapon."
+            "Thorium pre-Primordials melee weapon.",
+            "https://thoriummod.wiki.gg/wiki/Terrarium_Spear"
           ],
           [
             "Terrarium Hyper Disc",
             "Weapon",
             "Thorium",
-            "Thorium pre-Primordials melee weapon."
-          ],
-          [
-            "Ocean's Judgement",
-            "Weapon",
-            "Thorium",
-            "Thorium endgame melee weapon after Primordials."
-          ],
-          [
-            "Seven Seas Devastator",
-            "Weapon",
-            "Thorium",
-            "Thorium endgame melee weapon after Primordials."
-          ],
-          [
-            "Tide Turner armor",
-            "Armor",
-            "Thorium",
-            "Thorium endgame melee armor; use the Depth-Helmet."
+            "Thorium pre-Primordials melee weapon.",
+            "https://thoriummod.wiki.gg/wiki/Terrarium_Hyper_Disc"
           ]
         ],
         "ranger": [
@@ -1612,52 +2063,711 @@
             "Terrarium Longbow",
             "Weapon",
             "Thorium",
-            "Thorium pre-Primordials ranged weapon."
+            "Thorium pre-Primordials ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Terrarium_Longbow"
           ],
           [
             "Terrarium Pulse Rifle",
             "Weapon",
             "Thorium",
-            "Thorium pre-Primordials ranged weapon."
+            "Thorium pre-Primordials ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Terrarium_Pulse_Rifle"
           ],
           [
             "Terrarium Bomber",
             "Weapon",
             "Thorium",
-            "Thorium pre-Primordials ranged weapon."
+            "Thorium pre-Primordials ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Terrarium_Bomber"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cal-pre-polterghast",
+      "name": "Calamity: Pre-Polterghast",
+      "gate": "After Providence; before Polterghast",
+      "note": "Providence unlocks Divine Geodes and Uelibloom progression, enabling Tarragon-tier equipment before Polterghast.",
+      "gear": {
+        "mage": [
+          [
+            "Nano Purge",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Providence magic weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Nano_Purge"
           ],
+          [
+            "Plasma Caster",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Providence magic weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Plasma_Caster"
+          ],
+          [
+            "Purge Guzzler",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Providence magic weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Purge_Guzzler"
+          ],
+          [
+            "Thorn Blossom",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Providence magic weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Thorn_Blossom"
+          ],
+          [
+            "Volterion",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Providence magic weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Volterion"
+          ],
+          [
+            "Prismatic armor",
+            "Armor",
+            "Calamity",
+            "Calamity post-Providence magic armor option.",
+            "https://calamitymod.wiki.gg/wiki/Prismatic_armor"
+          ],
+          [
+            "Tarragon armor",
+            "Armor",
+            "Calamity",
+            "Calamity post-Providence armor option.",
+            "https://calamitymod.wiki.gg/wiki/Tarragon_armor"
+          ]
+        ],
+        "melee": [
+          [
+            "Empyrean Knives",
+            "Weapon",
+            "Calamity",
+            "Calamity melee support option listed for pre-Polterghast.",
+            "https://calamitymod.wiki.gg/wiki/Empyrean_Knives"
+          ],
+          [
+            "Holy Collider",
+            "Weapon",
+            "Calamity",
+            "Calamity melee option listed for pre-Polterghast.",
+            "https://calamitymod.wiki.gg/wiki/Holy_Collider"
+          ],
+          [
+            "Tarragon armor",
+            "Armor",
+            "Calamity",
+            "Craftable after Providence using Divine Geodes and Uelibloom progression.",
+            "https://calamitymod.wiki.gg/wiki/Tarragon_armor"
+          ]
+        ],
+        "ranger": [
+          [
+            "Angelic Shotgun",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Providence ranged weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Angelic_Shotgun"
+          ],
+          [
+            "Blood Boiler",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Providence ranged/support option.",
+            "https://calamitymod.wiki.gg/wiki/Blood_Boiler"
+          ],
+          [
+            "Ontological Despoiler",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Providence ranged weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Ontological_Despoiler"
+          ],
+          [
+            "Spyker",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Providence ranged weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Spyker"
+          ],
+          [
+            "Telluric Glare",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Providence ranged weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Telluric_Glare"
+          ],
+          [
+            "Tarragon armor",
+            "Armor",
+            "Calamity",
+            "Craftable after Providence using Divine Geodes and Uelibloom progression.",
+            "https://calamitymod.wiki.gg/wiki/Tarragon_armor"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cal-pre-dog",
+      "name": "Calamity: Pre-Devourer of Gods",
+      "gate": "After Polterghast; before the Devourer of Gods",
+      "note": "Polterghast unlocks Ruinous Souls and Bloodflare-tier equipment. The Old Duke and the fourth Abyss layer also offer additional upgrades.",
+      "gear": {
+        "mage": [
+          [
+            "Dark Spark",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Polterghast magic weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Dark_Spark"
+          ],
+          [
+            "Phantasmal Fury",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Polterghast magic weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Phantasmal_Fury"
+          ],
+          [
+            "Shadowbolt Staff",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Polterghast magic weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Shadowbolt_Staff"
+          ],
+          [
+            "Venusian Trident",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Polterghast magic weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Venusian_Trident"
+          ],
+          [
+            "Vitriolic Viper",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Polterghast magic weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Vitriolic_Viper"
+          ],
+          [
+            "Bloodflare armor",
+            "Armor",
+            "Calamity",
+            "Crafted using Ruinous Souls after Polterghast.",
+            "https://calamitymod.wiki.gg/wiki/Bloodflare_armor"
+          ]
+        ],
+        "melee": [
+          [
+            "Banshee Hook",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Polterghast melee option.",
+            "https://calamitymod.wiki.gg/wiki/Banshee_Hook"
+          ],
+          [
+            "Crescent Moon",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Polterghast melee option.",
+            "https://calamitymod.wiki.gg/wiki/Crescent_Moon"
+          ],
+          [
+            "Death’s Ascension",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Polterghast melee option.",
+            "https://calamitymod.wiki.gg/wiki/Death%E2%80%99s_Ascension"
+          ],
+          [
+            "Galileo Gladius",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Polterghast melee option.",
+            "https://calamitymod.wiki.gg/wiki/Galileo_Gladius"
+          ],
+          [
+            "Neptune’s Bounty",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Polterghast melee option.",
+            "https://calamitymod.wiki.gg/wiki/Neptune%E2%80%99s_Bounty"
+          ],
+          [
+            "Bloodflare armor",
+            "Armor",
+            "Calamity",
+            "Crafted using Ruinous Souls after Polterghast.",
+            "https://calamitymod.wiki.gg/wiki/Bloodflare_armor"
+          ]
+        ],
+        "ranger": [
+          [
+            "Fetid Emesis",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Polterghast ranged weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Fetid_Emesis"
+          ],
+          [
+            "Halley’s Inferno",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Polterghast ranged weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Halley%E2%80%99s_Inferno"
+          ],
+          [
+            "Monsoon",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Polterghast ranged weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Monsoon"
+          ],
+          [
+            "Sulphuric Acid Cannon",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Polterghast ranged weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Sulphuric_Acid_Cannon"
+          ],
+          [
+            "Tau Cannon",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Polterghast ranged weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Tau_Cannon"
+          ],
+          [
+            "Bloodflare armor",
+            "Armor",
+            "Calamity",
+            "Crafted using Ruinous Souls after Polterghast.",
+            "https://calamitymod.wiki.gg/wiki/Bloodflare_armor"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cal-pre-yharon",
+      "name": "Calamity: Pre-Yharon",
+      "gate": "After the Devourer of Gods; before Yharon",
+      "note": "Defeating the Devourer of Gods unlocks Cosmilite and the next crafting tier; prepare for Yharon.",
+      "gear": {
+        "mage": [
+          [
+            "Hyperdeath Rift Scepter",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Devourer of Gods magic weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Hyperdeath_Rift_Scepter"
+          ],
+          [
+            "Omicron",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Devourer of Gods magic weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Omicron"
+          ],
+          [
+            "Primordial Ancient",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Devourer of Gods magic weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Primordial_Ancient"
+          ],
+          [
+            "Tesla Cannon",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Devourer of Gods magic weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Tesla_Cannon"
+          ],
+          [
+            "Voltaic Climax",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Devourer of Gods magic weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Voltaic_Climax"
+          ],
+          [
+            "Silva armor",
+            "Armor",
+            "Calamity",
+            "Calamity post-Devourer of Gods mage armor option.",
+            "https://calamitymod.wiki.gg/wiki/Silva_armor"
+          ]
+        ],
+        "melee": [
+          [
+            "Cosmic Discharge",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Devourer of Gods melee weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Cosmic_Discharge"
+          ],
+          [
+            "Devil’s Devastation",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Devourer of Gods melee weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Devil%E2%80%99s_Devastation"
+          ],
+          [
+            "Galaxy Smasher",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Devourer of Gods melee weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Galaxy_Smasher"
+          ],
+          [
+            "Murasama",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Devourer of Gods melee weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Murasama"
+          ],
+          [
+            "The Obliterator",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Devourer of Gods melee weapon option.",
+            "https://calamitymod.wiki.gg/wiki/The_Obliterator"
+          ],
+          [
+            "God Slayer armor",
+            "Armor",
+            "Calamity",
+            "Calamity armor tier after the Devourer of Gods.",
+            "https://calamitymod.wiki.gg/wiki/God_Slayer_armor"
+          ]
+        ],
+        "ranger": [
+          [
+            "Cleansing Blaze",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Devourer of Gods ranged weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Cleansing_Blaze"
+          ],
+          [
+            "Onyxia",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Devourer of Gods ranged weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Onyxia"
+          ],
+          [
+            "Scorched Earth",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Devourer of Gods ranged weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Scorched_Earth"
+          ],
+          [
+            "Thread of Eradication",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Devourer of Gods ranged weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Thread_of_Eradication"
+          ],
+          [
+            "Universal Genesis",
+            "Weapon",
+            "Calamity",
+            "Calamity post-Devourer of Gods ranged weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Universal_Genesis"
+          ],
+          [
+            "God Slayer armor",
+            "Armor",
+            "Calamity",
+            "Calamity armor tier after the Devourer of Gods.",
+            "https://calamitymod.wiki.gg/wiki/God_Slayer_armor"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cal-pre-exo",
+      "name": "Calamity: Pre-Exo Mechs / Supreme Calamitas",
+      "gate": "After Yharon; before the Exo Mechs and Supreme Calamitas",
+      "note": "After Yharon, build toward the final Calamity encounters. These are preparation options, not a single mandatory best-in-slot loadout.",
+      "gear": {
+        "mage": [
+          [
+            "Aetherflux Cannon",
+            "Weapon",
+            "Calamity",
+            "Calamity endgame magic weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Aetherflux_Cannon"
+          ],
+          [
+            "Hyperdeath Rift Scepter",
+            "Weapon",
+            "Calamity",
+            "Calamity endgame magic weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Hyperdeath_Rift_Scepter"
+          ],
+          [
+            "Primordial Ancient",
+            "Weapon",
+            "Calamity",
+            "Calamity endgame magic weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Primordial_Ancient"
+          ],
+          [
+            "Void Vortex",
+            "Weapon",
+            "Calamity",
+            "Calamity endgame magic weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Void_Vortex"
+          ],
+          [
+            "Yharim’s Crystal",
+            "Weapon",
+            "Calamity",
+            "Calamity endgame magic weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Yharim%E2%80%99s_Crystal"
+          ],
+          [
+            "Auric Tesla armor",
+            "Armor",
+            "Calamity",
+            "Calamity endgame armor tier available after Yharon.",
+            "https://calamitymod.wiki.gg/wiki/Auric_Tesla_armor"
+          ]
+        ],
+        "melee": [
+          [
+            "Ace’s High",
+            "Weapon",
+            "Calamity",
+            "Calamity endgame melee weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Ace%E2%80%99s_High"
+          ],
+          [
+            "Chicken Cannon",
+            "Weapon",
+            "Calamity",
+            "Calamity endgame melee weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Chicken_Cannon"
+          ],
+          [
+            "Dragon’s Breath",
+            "Weapon",
+            "Calamity",
+            "Calamity endgame melee weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Dragon%E2%80%99s_Breath"
+          ],
+          [
+            "Starmada",
+            "Weapon",
+            "Calamity",
+            "Calamity endgame melee weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Starmada"
+          ],
+          [
+            "Tyranny’s End",
+            "Weapon",
+            "Calamity",
+            "Calamity endgame melee weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Tyranny%E2%80%99s_End"
+          ],
+          [
+            "Auric Tesla armor",
+            "Armor",
+            "Calamity",
+            "Calamity endgame armor tier available after Yharon.",
+            "https://calamitymod.wiki.gg/wiki/Auric_Tesla_armor"
+          ]
+        ],
+        "ranger": [
+          [
+            "Photoviscerator",
+            "Weapon",
+            "Calamity",
+            "Calamity endgame ranged weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Photoviscerator"
+          ],
+          [
+            "Surge Driver",
+            "Weapon",
+            "Calamity",
+            "Calamity endgame ranged weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Surge_Driver"
+          ],
+          [
+            "Auric Tesla armor",
+            "Armor",
+            "Calamity",
+            "Calamity endgame armor tier available after Yharon.",
+            "https://calamitymod.wiki.gg/wiki/Auric_Tesla_armor"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cal-endgame",
+      "name": "Calamity: Endgame",
+      "gate": "After the Exo Mechs and Supreme Calamitas",
+      "note": "After the Exo Mechs and Supreme Calamitas. These are late-game completion options; the exact best loadout depends on class, difficulty, and playstyle.",
+      "gear": {
+        "mage": [
+          [
+            "Auric Tesla armor",
+            "Armor",
+            "Calamity",
+            "Calamity endgame armor tier.",
+            "https://calamitymod.wiki.gg/wiki/Auric_Tesla_armor"
+          ],
+          [
+            "Apotheosis",
+            "Weapon",
+            "Calamity",
+            "Calamity endgame magic weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Apotheosis"
+          ]
+        ],
+        "melee": [
+          [
+            "Auric Tesla armor",
+            "Armor",
+            "Calamity",
+            "Calamity endgame armor tier.",
+            "https://calamitymod.wiki.gg/wiki/Auric_Tesla_armor"
+          ],
+          [
+            "Ark of the Cosmos",
+            "Weapon",
+            "Calamity",
+            "Calamity endgame melee weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Ark_of_the_Cosmos"
+          ]
+        ],
+        "ranger": [
+          [
+            "Auric Tesla armor",
+            "Armor",
+            "Calamity",
+            "Calamity endgame armor tier.",
+            "https://calamitymod.wiki.gg/wiki/Auric_Tesla_armor"
+          ],
+          [
+            "Magnomaly Cannon",
+            "Weapon",
+            "Calamity",
+            "Calamity endgame ranged weapon option.",
+            "https://calamitymod.wiki.gg/wiki/Magnomaly_Cannon"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "thorium-endgame",
+      "name": "Thorium: Endgame",
+      "gate": "After defeating the Primordials",
+      "note": "Thorium’s final gear tier after its final boss, the Primordials. This is separate from Calamity’s endgame progression.",
+      "gear": {
+        "mage": [
+          [
+            "Almanac of Agony",
+            "Weapon",
+            "Thorium",
+            "Thorium endgame magic weapon option.",
+            "https://thoriummod.wiki.gg/wiki/Almanac_of_Agony"
+          ],
+          [
+            "Devil's Claw",
+            "Weapon",
+            "Thorium",
+            "Thorium post-Moon Lord magic weapon; crafted with Inferno Essence.",
+            "https://thoriummod.wiki.gg/wiki/Devil's_Claw"
+          ],
+          [
+            "Pyromancer armor",
+            "Armor",
+            "Thorium",
+            "Thorium endgame magic armor option.",
+            "https://thoriummod.wiki.gg/wiki/Pyromancer_armor"
+          ]
+        ],
+        "melee": [
+          [
+            "Ocean's Judgement",
+            "Weapon",
+            "Thorium",
+            "Thorium endgame melee weapon.",
+            "https://thoriummod.wiki.gg/wiki/Ocean's_Judgement"
+          ],
+          [
+            "Seven Seas Devastator",
+            "Weapon",
+            "Thorium",
+            "Thorium endgame melee weapon.",
+            "https://thoriummod.wiki.gg/wiki/Seven_Seas_Devastator"
+          ],
+          [
+            "Tide Turner armor",
+            "Armor",
+            "Thorium",
+            "Thorium endgame melee armor option.",
+            "https://thoriummod.wiki.gg/wiki/Tide_Turner_armor"
+          ]
+        ],
+        "ranger": [
           [
             "Omni-Cannon",
             "Weapon",
             "Thorium",
-            "Thorium endgame ranged weapon after Primordials."
+            "Thorium endgame ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Omni-Cannon"
           ],
           [
             "Omni-Bow",
             "Weapon",
             "Thorium",
-            "Thorium endgame ranged weapon after Primordials."
+            "Thorium endgame ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Omni-Bow"
           ],
           [
             "The Javelin",
             "Weapon",
             "Thorium",
-            "Thorium endgame ranged weapon after Primordials."
+            "Thorium endgame ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/The_Javelin"
           ],
           [
             "Wyrm Decimator",
             "Weapon",
             "Thorium",
-            "Thorium endgame ranged weapon after Primordials."
+            "Thorium endgame ranged weapon.",
+            "https://thoriummod.wiki.gg/wiki/Wyrm_Decimator"
           ],
           [
             "Assassin armor",
             "Armor",
             "Thorium",
-            "Thorium endgame ranged armor."
+            "Thorium endgame ranged armor option.",
+            "https://thoriummod.wiki.gg/wiki/Assassin_armor"
           ]
         ]
       }
     }
+  ],
+  "mods": {
+    "terraria": "1.4.4.9",
+    "tmodloader": "Exact build not provided; see note",
+    "calamity": "2.2.4",
+    "thorium": "1.7.3.0"
+  },
+  "notes": [
+    "The source field means the mod that adds the item. A vanilla item remains Vanilla even when recommended by a mod guide.",
+    "Calamity post-Moon Lord stages follow the official class setup guide: Providence, Polterghast, Devourer of Gods, Yharon, then the Exo Mechs and Supreme Calamitas.",
+    "Thorium post-Moon Lord stages are shown separately: pre-Primordials, then Thorium endgame after the Primordials.",
+    "Thorium’s official class setup guide is marked Revised, but many individual tier sections retain older last-updated dates. Thorium 1.7.3.0 includes balance changes; treat these as curated viable options rather than guaranteed best-in-slot.",
+    "Some entries are curated examples, not an exhaustive list of every viable weapon, armor, accessory, ammunition, and support item.",
+    "The exact tModLoader build was not supplied. This data targets the stated Calamity 2.2.4 and Thorium 1.7.3.0 versions and does not claim compatibility with an unspecified tModLoader build."
   ]
 }
